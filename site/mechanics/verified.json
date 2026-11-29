@@ -18,7 +18,7 @@
    "Projectile.OnHit": "9cc9daec4ec0fc05",
    "SE_Stats.ModifyAdrenaline": "c2be2d0e7b34cd5f"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "blocking": {
   "methods": {
@@ -41,7 +41,7 @@
    "Skills.GetSkillFactor": "6f41779459992af6",
    "Skills.GetSkillLevel": "141f9c6b3a5cdda7"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "comfort": {
   "methods": {
@@ -57,7 +57,7 @@
    "SE_Rested.Setup": "b65cefd031c2008b",
    "SE_Rested.UpdateTTL": "111d3cf695fe8f13"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "creature-behavior": {
   "methods": {
@@ -83,7 +83,7 @@
    "SpawnAbility.Spawn": "f63a6e47950c18fc",
    "WearNTear.RPC_Damage": "bed29f2b376cd823"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "creature-levels": {
   "methods": {
@@ -104,7 +104,7 @@
    "SpawnSystem.Spawn": "4767d706bb463912",
    "TriggerSpawner.Spawn": "7091c5a823d3b31d"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "damage-types": {
   "methods": {
@@ -127,7 +127,7 @@
    "Player.GetBodyArmor": "1f6c0de02a0c2133",
    "SEMan.ApplyDamageMods": "e8b67a3135142cbd"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "drops": {
   "methods": {
@@ -141,7 +141,7 @@
    "Player.LateUpdate": "69158421ca394d76",
    "ZNet.GetNrOfPlayers": "7f30b14b98d970d0"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "food": {
   "methods": {
@@ -157,9 +157,15 @@
    "Player.UpdateStats": "18583f01de714bd5",
    "SE_Stats.ModifyHealthRegen": "c45d7305c256055a"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "forge-of-potential": {
+  "changed": [
+   "ZoneSystem.GenerateLocationsTimeSliced",
+   "InventoryGui.DoCrafting",
+   "Player.GetItemUpgradeChance"
+  ],
+  "changedIn": "1.0.31",
   "methods": {
    "InventoryGui.DoCrafting": "e2e1ef44166a6915",
    "InventoryGui.UpdateRecipe": "df487183528a5751",
@@ -185,7 +191,7 @@
    "SE_Frost.AddDamage": "ba807658815e82ba",
    "SE_Frost.ModifySpeed": "ef875c558e43d91d"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "healing": {
   "methods": {
@@ -204,7 +210,7 @@
    "Projectile.OnHit": "9cc9daec4ec0fc05",
    "ZNet.GetTime": "c1bb8e512a0f37af"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "item-upgrades": {
   "methods": {
@@ -219,9 +225,13 @@
    "Piece.Requirement.GetAmount": "865d5669682df3e6",
    "Recipe.GetRequiredStationLevel": "f1fd98db0749ea7c"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "multiplayer": {
+  "changed": [
+   "SpawnSystem.UpdateSpawnList"
+  ],
+  "changedIn": "1.0.31",
   "methods": {
    "Attack.DoMeleeAttack": "6f62bd9ec51aa482",
    "BaseAI.UpdateAI": "74dd8c8cc28f2057",
@@ -294,9 +304,13 @@
    "SpawnSystem.IsSpawnPointGood": "723bd1187401b05c",
    "WearNTear.RPC_Damage": "bed29f2b376cd823"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "progression": {
+  "changed": [
+   "SpawnSystem.UpdateSpawnList"
+  ],
+  "changedIn": "1.0.31",
   "methods": {
    "Aoe.Setup": "25991ae88f637e9e",
    "CraftingStation.GetLevel": "84d2963d0a92a9fa",
@@ -317,6 +331,10 @@
   "version": "1.0.21"
  },
  "raids": {
+  "changed": [
+   "ZoneSystem.GetGlobalKey"
+  ],
+  "changedIn": "1.0.31",
   "methods": {
    "Character.OnDeath": "317e84cb7306e021",
    "EffectArea.GetBaseValue": "db6f88c3ed2b741a",
@@ -337,6 +355,10 @@
   "version": "1.0.21"
  },
  "skills": {
+  "changed": [
+   "InventoryGui.DoCrafting"
+  ],
+  "changedIn": "1.0.31",
   "methods": {
    "Attack.DoAreaAttack": "11fbd33bf5a92ce6",
    "Attack.DoMeleeAttack": "6f62bd9ec51aa482",
@@ -419,9 +441,13 @@
    "Tameable.UseItem": "c39a62825a007614",
    "TeleportWorld.Teleport": "e3f85717cc88564e"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "weapons": {
+  "changed": [
+   "Tameable.UnsummonMaxInstances"
+  ],
+  "changedIn": "1.0.31",
   "methods": {
    "Aoe.Setup": "25991ae88f637e9e",
    "Attack.CanStartChainAttack": "0fa0e0a9e83aa94a",
