@@ -723,9 +723,10 @@ def refine_odds(chance: float, break_chance: float) -> dict:
 
 def refine_return(amount: int, per_level: int, level: int, fraction: float) -> int:
     """What a broken item gives back of one recoverable cost resource (InventoryGui.DoCrafting):
-    ⌈(GetAmount(1) + GetAmount(level - 1)) × fraction⌉, level being the quality the attempt aimed for."""
+    Mathf.RoundToInt(Σ GetAmount(k) for k in 1..level-1 × fraction), level being the quality the attempt aimed for.
+    RoundToInt rounds half to even, like round()."""
     cost = lambda q: amount if q <= 1 else math.floor(upgrade_cost_multiplier(q) * per_level)
-    return math.ceil((cost(1) + cost(level - 1)) * fraction)
+    return round(sum(cost(k) for k in range(1, level)) * fraction)
 
 
 def refine_time(level: int) -> float:

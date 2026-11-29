@@ -25,7 +25,8 @@ freezes the animation for 0.15 s. Skills and status effects don't change attack 
 - shot damage = weapon damage × projectiles (Dundr 12) × spawned copies that carry it (Staff of Fracturing: 12 splinters)
 - summon's hit = its damage × √U(0.75, 1) × (1 + 0.02 × the staff's skill level when summoned): up to ×3 at skill 100
 - summons out: no new one while m_maxSpawned of that creature are loaded (anyone's); Dead Raiser and Spirit Caller summons
-  follow you, and each new one unsummons your oldest of that creature beyond the staff's quality (1–4)
+  follow you, and each new one unsummons your oldest of that creature beyond the staff's quality (1–4); the four Spirit
+  Caller animals count together (m_summonNameBlockers)
 
 The tables group weapons by category, with the skill each trains, lowest DPS first, in the format of each item
 page's stats table: one hit's damage, then the primary attack's hits, seconds, DPS and damage per stamina, and the

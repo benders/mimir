@@ -355,9 +355,10 @@ class Charts(unittest.TestCase):
         o = M.refine_odds(0.65, 0.1)
         self.assertAlmostEqual(o["break"], 0.1)
         self.assertAlmostEqual(o["reduce"], 0.25)
-        # ⌈(GetAmount(1) + GetAmount(level - 1)) × fraction⌉: Bronze 5 + 3/level, aiming for quality 5
-        self.assertEqual(M.refine_return(5, 3, 5, 0.35), 6)    # (5 + 12) × 0.35 = 5.95
-        self.assertEqual(M.refine_return(5, 3, 2, 0.35), 4)    # (5 + 5) × 0.35 = 3.5
+        # RoundToInt(Σ GetAmount(1..level-1) × fraction): Bronze 5 + 3/level, aiming for quality 5
+        self.assertEqual(M.refine_return(5, 3, 5, 0.35), 9)    # (5 + 3 + 6 + 12) × 0.35 = 9.1
+        self.assertEqual(M.refine_return(5, 3, 2, 0.35), 2)    # 5 × 0.35 = 1.75
+        self.assertEqual(M.refine_return(5, 3, 2, 0.5), 2)     # 2.5: half to even
         self.assertEqual(M.refine_time(5), 13)
         self.assertAlmostEqual(M.refine_streak(0.5, 3), 0.125)
 

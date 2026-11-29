@@ -160,25 +160,19 @@
   "version": "1.0.31"
  },
  "forge-of-potential": {
-  "changed": [
-   "ZoneSystem.GenerateLocationsTimeSliced",
-   "InventoryGui.DoCrafting",
-   "Player.GetItemUpgradeChance"
-  ],
-  "changedIn": "1.0.31",
   "methods": {
-   "InventoryGui.DoCrafting": "e2e1ef44166a6915",
+   "InventoryGui.DoCrafting": "a905194b65d9eaad",
    "InventoryGui.UpdateRecipe": "df487183528a5751",
    "InventoryGui.UpdateRecipeList": "62d4cbb2b1de3228",
    "Piece.Requirement.GetAmount": "865d5669682df3e6",
    "Player.ConsumeResources": "9f216fba84092b77",
-   "Player.GetItemUpgradeChance": "ea48ed8f057fb667",
+   "Player.GetItemUpgradeChance": "5d27e386a060f740",
    "Player.HaveRequirements": "6b668da568103ca4",
    "Player.RequiredCraftingStation": "314ef1787dde3961",
-   "ZoneSystem.GenerateLocationsTimeSliced": "acddf7956b8a57a7",
+   "ZoneSystem.GenerateLocationsTimeSliced": "4ac8d1b1b6e68d08",
    "ZoneSystem.RemoveUnplacedLocations": "4bebcbce14b7575f"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "frost": {
   "methods": {
@@ -228,10 +222,6 @@
   "version": "1.0.31"
  },
  "multiplayer": {
-  "changed": [
-   "SpawnSystem.UpdateSpawnList"
-  ],
-  "changedIn": "1.0.31",
   "methods": {
    "Attack.DoMeleeAttack": "6f62bd9ec51aa482",
    "BaseAI.UpdateAI": "74dd8c8cc28f2057",
@@ -256,7 +246,7 @@
    "Ship.UpdateOwner": "47f239e36b8e3485",
    "SpawnSystem.FindBaseSpawnPoint": "0cb26faa49debe1c",
    "SpawnSystem.IsSpawnPointGood": "723bd1187401b05c",
-   "SpawnSystem.UpdateSpawnList": "55066c5eeb964399",
+   "SpawnSystem.UpdateSpawnList": "70df677ff8288f1e",
    "SpawnSystem.UpdateSpawning": "c812f23d14b2c2ac",
    "TriggerSpawner.Spawn": "7091c5a823d3b31d",
    "Vagon.RPC_RequestOwn": "3003a648b30908bb",
@@ -270,7 +260,7 @@
    "ZNetScene.PointInsideActiveArea": "5e494e69b37c5320",
    "ZoneSystem.GetZonePos": "e4c05fae3d00a2f1"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "player-base": {
   "methods": {
@@ -307,10 +297,6 @@
   "version": "1.0.31"
  },
  "progression": {
-  "changed": [
-   "SpawnSystem.UpdateSpawnList"
-  ],
-  "changedIn": "1.0.31",
   "methods": {
    "Aoe.Setup": "25991ae88f637e9e",
    "CraftingStation.GetLevel": "84d2963d0a92a9fa",
@@ -321,20 +307,16 @@
    "MineRock5.RPC_Damage": "341d8a19b91052cd",
    "OfferingBowl.UseItem": "e513d0cc672004e4",
    "RandEventSystem.HaveGlobalKeys": "6097108281ca89ad",
-   "SpawnSystem.UpdateSpawnList": "55066c5eeb964399",
+   "SpawnSystem.UpdateSpawnList": "70df677ff8288f1e",
    "StationExtension.FindExtensions": "45e8d8a82278cdec",
    "Trader.UseItem": "52718f5a6be27dc2",
    "TreeBase.RPC_Damage": "7f7ac4cd8dabc551",
    "TriggerPersistentEventOnDestroy": "d88c690f36974cd2",
    "ZoneSystem.GetKeyValue": "bb4f5e6788e884e0"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "raids": {
-  "changed": [
-   "ZoneSystem.GetGlobalKey"
-  ],
-  "changedIn": "1.0.31",
   "methods": {
    "Character.OnDeath": "317e84cb7306e021",
    "EffectArea.GetBaseValue": "db6f88c3ed2b741a",
@@ -350,15 +332,11 @@
    "RandEventSystem.UpdateRandomEvent": "51252a7366072bcd",
    "RandomEvent.Update": "264d88e653db60dd",
    "SpawnSystem.UpdateSpawning": "c812f23d14b2c2ac",
-   "ZoneSystem.GetGlobalKey": "d3d3af903c977fb3"
+   "ZoneSystem.GetGlobalKey": "892584bd159106e5"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "skills": {
-  "changed": [
-   "InventoryGui.DoCrafting"
-  ],
-  "changedIn": "1.0.31",
   "methods": {
    "Attack.DoAreaAttack": "11fbd33bf5a92ce6",
    "Attack.DoMeleeAttack": "6f62bd9ec51aa482",
@@ -366,7 +344,7 @@
    "CookingStation.OnInteract": "f7d80c6043ad0ce5",
    "FishingFloat.FixedUpdate": "087c0d7cb78688ac",
    "Humanoid.BlockAttack": "dde323942b9fe222",
-   "InventoryGui.DoCrafting": "e2e1ef44166a6915",
+   "InventoryGui.DoCrafting": "a905194b65d9eaad",
    "InventoryGui.RepairOneItem": "2443a079899c5b62",
    "Pickable.Interact": "a5d946edd2b8c6aa",
    "Player.CheckRun": "73384b5b8a9ad0da",
@@ -388,7 +366,7 @@
    "Skills.Skill.GetNextLevelRequirement": "363e6715f72b2d7c",
    "Skills.Skill.Raise": "9431d3cc640e48d5"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  },
  "taming": {
   "methods": {
@@ -444,10 +422,6 @@
   "version": "1.0.31"
  },
  "weapons": {
-  "changed": [
-   "Tameable.UnsummonMaxInstances"
-  ],
-  "changedIn": "1.0.31",
   "methods": {
    "Aoe.Setup": "25991ae88f637e9e",
    "Attack.CanStartChainAttack": "0fa0e0a9e83aa94a",
@@ -483,8 +457,8 @@
    "SpawnAbility.Spawn": "f63a6e47950c18fc",
    "SpawnSystem.GetNrOfInstances": "a7b760be5275e651",
    "Tameable.Command": "43667d1a85e4dcba",
-   "Tameable.UnsummonMaxInstances": "191a9eee30479530"
+   "Tameable.UnsummonMaxInstances": "6f4a15c12d31423e"
   },
-  "version": "1.0.21"
+  "version": "1.0.31"
  }
 }
