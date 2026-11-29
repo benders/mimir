@@ -3635,7 +3635,7 @@
   "stage": "Swamp",
   "via": {
    "how": "source",
-   "from": "container_chest_b595e4"
+   "from": "container_chest_69903c"
   }
  },
  {
@@ -4769,7 +4769,7 @@
   "stage": "Plains",
   "via": {
    "how": "source",
-   "from": "container_chest_32e6eb"
+   "from": "container_chest_adcb0a"
   }
  },
  {
@@ -6014,7 +6014,7 @@
   "stage": "Meadows",
   "via": {
    "how": "source",
-   "from": "container_chest_469dd9"
+   "from": "container_chest_ac531d"
   }
  },
  {
@@ -6029,7 +6029,7 @@
   "stage": "Meadows",
   "via": {
    "how": "source",
-   "from": "container_chest_ee7ce3"
+   "from": "container_chest_a3262b"
   }
  },
  {
@@ -6384,7 +6384,7 @@
   "stage": "Meadows",
   "via": {
    "how": "source",
-   "from": "container_chest_b98761"
+   "from": "container_chest_2ef01a"
   }
  },
  {
@@ -7078,7 +7078,7 @@
   "toolTier": 4,
   "damages": {
    "slash": 188,
-   "chop": 40
+   "chop": 90
   },
   "damagesPerLevel": {
    "slash": 10,
@@ -7206,7 +7206,7 @@
   "toolTier": 4,
   "damages": {
    "slash": 198,
-   "chop": 40,
+   "chop": 90,
    "lightning": 45
   },
   "damagesPerLevel": {
@@ -7310,7 +7310,7 @@
   "toolTier": 4,
   "damages": {
    "slash": 154,
-   "chop": 40,
+   "chop": 90,
    "fire": 12,
    "frost": 88
   },
@@ -7569,7 +7569,7 @@
   "stage": "Mountain",
   "via": {
    "how": "source",
-   "from": "container_chest_87dfbe"
+   "from": "container_chest_f1313a"
   }
  },
  {
@@ -11863,7 +11863,7 @@
   "stage": "Plains",
   "via": {
    "how": "source",
-   "from": "container_chest_5e70b4"
+   "from": "container_chest_0e903d"
   }
  },
  {
@@ -12527,8 +12527,7 @@
   "skill": "Crossbows",
   "toolTier": 5,
   "damages": {
-   "pierce": 200,
-   "chop": 140
+   "pierce": 200
   },
   "damagesPerLevel": {
    "pierce": 3
@@ -12596,8 +12595,7 @@
   "skill": "Crossbows",
   "toolTier": 6,
   "damages": {
-   "pierce": 264,
-   "chop": 180
+   "pierce": 264
   },
   "damagesPerLevel": {
    "pierce": 8,
@@ -12703,7 +12701,6 @@
   "toolTier": 6,
   "damages": {
    "pierce": 274,
-   "chop": 180,
    "lightning": 45
   },
   "damagesPerLevel": {
@@ -12784,7 +12781,6 @@
   "toolTier": 6,
   "damages": {
    "pierce": 232,
-   "chop": 180,
    "fire": 12,
    "frost": 88
   },
@@ -12866,8 +12862,7 @@
   "skill": "Crossbows",
   "toolTier": 6,
   "damages": {
-   "pierce": 220,
-   "chop": 160
+   "pierce": 220
   },
   "damagesPerLevel": {
    "pierce": 3
@@ -12945,8 +12940,7 @@
   "skill": "Crossbows",
   "toolTier": 6,
   "damages": {
-   "pierce": 220,
-   "chop": 160
+   "pierce": 220
   },
   "damagesPerLevel": {
    "pierce": 3
@@ -13024,7 +13018,6 @@
   "toolTier": 6,
   "damages": {
    "pierce": 220,
-   "chop": 160,
    "lightning": 10
   },
   "damagesPerLevel": {
@@ -13103,7 +13096,6 @@
   "toolTier": 6,
   "damages": {
    "pierce": 220,
-   "chop": 160,
    "poison": 10
   },
   "damagesPerLevel": {
@@ -19886,7 +19878,7 @@
   "stage": "AshLands",
   "via": {
    "how": "source",
-   "from": "container_charred_chest_af9c87"
+   "from": "container_charred_chest_e497dc"
   }
  },
  {
@@ -19901,7 +19893,7 @@
   "stage": "AshLands",
   "via": {
    "how": "source",
-   "from": "container_charred_chest_af9c87"
+   "from": "container_charred_chest_e497dc"
   }
  },
  {
@@ -19916,7 +19908,7 @@
   "stage": "AshLands",
   "via": {
    "how": "source",
-   "from": "container_charred_chest_af9c87"
+   "from": "container_charred_chest_e497dc"
   }
  },
  {
@@ -25224,7 +25216,7 @@
   "stage": "Mistlands",
   "via": {
    "how": "source",
-   "from": "container_dvergr_treasure_chest_00ba5d"
+   "from": "container_dvergr_treasure_chest_4f826a"
   }
  },
  {
@@ -27518,7 +27510,7 @@
   "stage": "Meadows",
   "via": {
    "how": "source",
-   "from": "container_chest_b98761"
+   "from": "container_chest_2ef01a"
   }
  },
  {
@@ -27582,11 +27574,7 @@
   "modifiers": {
    "movement": -0.05
   },
-  "stage": "Meadows",
-  "via": {
-   "how": "source",
-   "from": "deepnorth_lantern_standing"
-  }
+  "unobtainable": true
  },
  {
   "id": "Lantern_hooded",
@@ -27710,7 +27698,7 @@
   "description": "A fine linen thread made out of a strong flax filament.",
   "type": "Material",
   "icon": "linenthread",
-  "weight": 2,
+  "weight": 0.5,
   "stack": 50,
   "maxQuality": 1,
   "stage": "Plains",
@@ -29113,7 +29101,7 @@
   "stage": "Meadows",
   "via": {
    "how": "source",
-   "from": "container_chest_1cdea1"
+   "from": "container_chest_29656a"
   }
  },
  {
@@ -33483,7 +33471,7 @@
   "stage": "Meadows",
   "via": {
    "how": "source",
-   "from": "container_chest_b98761"
+   "from": "container_chest_2ef01a"
   }
  },
  {
@@ -36891,7 +36879,7 @@
   "stage": "Meadows",
   "via": {
    "how": "source",
-   "from": "container_chest_b98761"
+   "from": "container_chest_2ef01a"
   }
  },
  {
@@ -37552,7 +37540,7 @@
   "stage": "Swamp",
   "via": {
    "how": "source",
-   "from": "container_chest_b595e4"
+   "from": "container_chest_69903c"
   }
  },
  {
@@ -39130,7 +39118,7 @@
   "stage": "BlackForest",
   "via": {
    "how": "source",
-   "from": "container_chest_1f748a"
+   "from": "container_chest_5d6a8a"
   }
  },
  {
@@ -43162,7 +43150,7 @@
   "stage": "Mistlands",
   "via": {
    "how": "source",
-   "from": "container_dvergr_treasure_chest_00ba5d"
+   "from": "container_dvergr_treasure_chest_4f826a"
   }
  },
  {
@@ -45965,12 +45953,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
   "stage": "Meadows",
   "via": {
    "how": "source",
-   "from": "container_chest_39904f"
+   "from": "container_chest_2ef01a"
   }
  },
  {
@@ -45985,12 +45973,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
   "stage": "Meadows",
   "via": {
    "how": "source",
-   "from": "container_chest_39904f"
+   "from": "container_chest_2ef01a"
   }
  },
  {
@@ -46005,12 +45993,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "Meadows",
+  "stage": "BlackForest",
   "via": {
    "how": "source",
-   "from": "container_chest_39904f"
+   "from": "container_chest_5d6a8a"
   }
  },
  {
@@ -46025,12 +46013,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "Meadows",
+  "stage": "BlackForest",
   "via": {
    "how": "source",
-   "from": "container_chest_39904f"
+   "from": "container_chest_5d6a8a"
   }
  },
  {
@@ -46045,12 +46033,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "BlackForest",
+  "stage": "Swamp",
   "via": {
    "how": "source",
-   "from": "container_chest_1f748a"
+   "from": "container_chest_69903c"
   }
  },
  {
@@ -46065,12 +46053,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "BlackForest",
+  "stage": "Swamp",
   "via": {
    "how": "source",
-   "from": "container_chest_1f748a"
+   "from": "container_chest_69903c"
   }
  },
  {
@@ -46085,12 +46073,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "Swamp",
+  "stage": "Mountain",
   "via": {
    "how": "source",
-   "from": "container_chest_b595e4"
+   "from": "container_chest_ead046"
   }
  },
  {
@@ -46105,12 +46093,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "Swamp",
+  "stage": "Mountain",
   "via": {
    "how": "source",
-   "from": "container_chest_b595e4"
+   "from": "container_chest_ead046"
   }
  },
  {
@@ -46125,12 +46113,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "Mountain",
+  "stage": "Plains",
   "via": {
    "how": "source",
-   "from": "container_chest_194b8f"
+   "from": "goblin_trashpile"
   }
  },
  {
@@ -46145,12 +46133,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "Mountain",
+  "stage": "Plains",
   "via": {
    "how": "source",
-   "from": "container_chest_194b8f"
+   "from": "goblin_trashpile"
   }
  },
  {
@@ -46165,7 +46153,7 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
   "stage": "Plains",
   "via": {
@@ -46185,7 +46173,7 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
   "stage": "Plains",
   "via": {
@@ -46205,12 +46193,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "Mistlands",
+  "stage": "AshLands",
   "via": {
    "how": "source",
-   "from": "container_dvergr_treasure_chest_00ba5d"
+   "from": "ashland_pot1_green"
   }
  },
  {
@@ -46225,12 +46213,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
-  "stage": "Mistlands",
+  "stage": "AshLands",
   "via": {
    "how": "source",
-   "from": "container_dvergr_treasure_chest_00ba5d"
+   "from": "ashland_pot1_green"
   }
  },
  {
@@ -46245,12 +46233,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
   "stage": "DeepNorth",
   "via": {
    "how": "source",
-   "from": "container_ancient_chest_84ed93"
+   "from": "container_ancient_chest_d8e1f5"
   }
  },
  {
@@ -46265,12 +46253,12 @@
   "upgrader": {
    "chance": 0.65,
    "breakChance": 1,
-   "breakReturn": 0.35
+   "breakReturn": 0.65
   },
   "stage": "DeepNorth",
   "via": {
    "how": "source",
-   "from": "container_ancient_chest_84ed93"
+   "from": "container_ancient_chest_d8e1f5"
   }
  },
  {

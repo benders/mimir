@@ -928,8 +928,8 @@
    "items": [
     {
      "item": "AncientCoin",
-     "min": 11,
-     "max": 55,
+     "min": 5,
+     "max": 11,
      "weight": 2
     },
     {
@@ -942,19 +942,19 @@
      "item": "AncientGemstoneGreen",
      "min": 1,
      "max": 1,
-     "weight": 0.5
+     "weight": 0.2
     },
     {
      "item": "AncientGemstoneOrange",
      "min": 1,
      "max": 1,
-     "weight": 0.4
+     "weight": 0.2
     },
     {
      "item": "AncientGemstonePurple",
      "min": 1,
      "max": 1,
-     "weight": 0.3
+     "weight": 0.2
     },
     {
      "item": "Copper",
@@ -975,28 +975,16 @@
      "weight": 1
     },
     {
-     "item": "Upgrader6Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader6Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.025
-    },
-    {
      "item": "Upgrader7Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.025
+     "weight": 0.2
     },
     {
      "item": "Upgrader7Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.0125
+     "weight": 0.1
     },
     {
      "item": "BlackCore",
@@ -2675,7 +2663,7 @@
      "item": "Upgrader6Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
      "item": "Upgrader6Weapon",
@@ -2764,25 +2752,25 @@
      "weight": 0.2
     },
     {
-     "item": "Upgrader1Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader1Weapon",
+     "item": "Upgrader0Armor",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader2Armor",
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
+    },
+    {
+     "item": "Upgrader1Armor",
      "min": 1,
      "max": 1,
      "weight": 0.01
     },
     {
-     "item": "Upgrader2Weapon",
+     "item": "Upgrader1Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -2967,7 +2955,7 @@
      "item": "Upgrader6Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.02
+     "weight": 0.04
     },
     {
      "item": "Upgrader6Weapon",
@@ -3074,7 +3062,7 @@
      "item": "Upgrader7Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
      "item": "Upgrader7Weapon",
@@ -3201,8 +3189,8 @@
    "frost": "Resistant"
   },
   "contains": {
-   "min": 2,
-   "max": 3,
+   "min": 3,
+   "max": 4,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -3210,6 +3198,12 @@
      "item": "Coins",
      "min": 12,
      "max": 54,
+     "weight": 1
+    },
+    {
+     "item": "ArrowNeedle",
+     "min": 5,
+     "max": 10,
      "weight": 1
     },
     {
@@ -3225,25 +3219,25 @@
      "weight": 0.5
     },
     {
-     "item": "Upgrader5Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader5Weapon",
+     "item": "Upgrader4Armor",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader6Armor",
+     "item": "Upgrader4Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.025
     },
     {
-     "item": "Upgrader6Weapon",
+     "item": "Upgrader5Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader5Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -3339,16 +3333,16 @@
      "weight": 1
     },
     {
-     "item": "Coins",
-     "min": 33,
-     "max": 66,
+     "item": "ArrowNeedle",
+     "min": 5,
+     "max": 15,
      "weight": 1
     },
     {
      "item": "THSwordWood",
      "min": 1,
      "max": 1,
-     "weight": 0.2
+     "weight": 0.1
     },
     {
      "item": "Hook",
@@ -3357,25 +3351,25 @@
      "weight": 0.5
     },
     {
-     "item": "Upgrader5Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader5Weapon",
+     "item": "Upgrader4Armor",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader6Armor",
+     "item": "Upgrader4Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.025
     },
     {
-     "item": "Upgrader6Weapon",
+     "item": "Upgrader5Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader5Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -3489,8 +3483,8 @@
    "frost": "Resistant"
   },
   "contains": {
-   "min": 2,
-   "max": 4,
+   "min": 3,
+   "max": 5,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -3531,25 +3525,25 @@
      "weight": 0.2
     },
     {
-     "item": "Upgrader1Armor",
+     "item": "Upgrader0Armor",
      "min": 1,
      "max": 1,
      "weight": 0.1
     },
     {
-     "item": "Upgrader1Weapon",
+     "item": "Upgrader0Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader2Armor",
+     "item": "Upgrader1Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
-     "item": "Upgrader2Weapon",
+     "item": "Upgrader1Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -3666,14 +3660,26 @@
     },
     {
      "item": "Needle",
-     "min": 2,
-     "max": 5,
+     "min": 1,
+     "max": 3,
+     "weight": 0.5
+    },
+    {
+     "item": "ArrowObsidian",
+     "min": 10,
+     "max": 15,
      "weight": 1
     },
     {
      "item": "Coins",
      "min": 10,
      "max": 40,
+     "weight": 1
+    },
+    {
+     "item": "ArrowPoison",
+     "min": 5,
+     "max": 10,
      "weight": 1
     },
     {
@@ -3686,28 +3692,28 @@
      "item": "AtgeirWood",
      "min": 1,
      "max": 1,
-     "weight": 0.2
+     "weight": 0.1
     },
     {
-     "item": "Upgrader4Armor",
+     "item": "Upgrader3Armor",
      "min": 1,
      "max": 1,
      "weight": 0.1
     },
     {
-     "item": "Upgrader4Weapon",
+     "item": "Upgrader3Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader5Armor",
+     "item": "Upgrader4Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
-     "item": "Upgrader5Weapon",
+     "item": "Upgrader4Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -3857,25 +3863,25 @@
      "weight": 0.5
     },
     {
-     "item": "Upgrader4Armor",
+     "item": "Upgrader3Armor",
      "min": 1,
      "max": 1,
      "weight": 0.1
     },
     {
-     "item": "Upgrader4Weapon",
+     "item": "Upgrader3Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader5Armor",
+     "item": "Upgrader4Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
-     "item": "Upgrader5Weapon",
+     "item": "Upgrader4Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -3920,8 +3926,8 @@
    "frost": "Resistant"
   },
   "contains": {
-   "min": 2,
-   "max": 3,
+   "min": 3,
+   "max": 4,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -3965,25 +3971,13 @@
      "item": "Upgrader0Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.1
+     "weight": 0.05
     },
     {
      "item": "Upgrader0Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader1Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader1Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
+     "weight": 0.025
     }
    ]
   },
@@ -4106,8 +4100,8 @@
    "frost": "Resistant"
   },
   "contains": {
-   "min": 2,
-   "max": 3,
+   "min": 3,
+   "max": 4,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -4152,6 +4146,18 @@
      "min": 1,
      "max": 1,
      "weight": 2
+    },
+    {
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader0Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
     }
    ]
   },
@@ -4192,8 +4198,8 @@
    "frost": "Resistant"
   },
   "contains": {
-   "min": 2,
-   "max": 3,
+   "min": 3,
+   "max": 4,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -4238,6 +4244,18 @@
      "min": 1,
      "max": 1,
      "weight": 2
+    },
+    {
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader0Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
     }
    ]
   },
@@ -4279,8 +4297,8 @@
    "frost": "Resistant"
   },
   "contains": {
-   "min": 2,
-   "max": 3,
+   "min": 3,
+   "max": 5,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -4330,25 +4348,13 @@
      "item": "Upgrader0Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.1
+     "weight": 0.05
     },
     {
      "item": "Upgrader0Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader1Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader1Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
+     "weight": 0.025
     }
    ]
   },
@@ -4390,8 +4396,8 @@
    "frost": "Resistant"
   },
   "contains": {
-   "min": 2,
-   "max": 3,
+   "min": 3,
+   "max": 5,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -4424,6 +4430,18 @@
      "min": 2,
      "max": 3,
      "weight": 1
+    },
+    {
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader0Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
     }
    ]
   },
@@ -4637,8 +4655,8 @@
    "items": [
     {
      "item": "AncientCoin",
-     "min": 4,
-     "max": 10,
+     "min": 3,
+     "max": 7,
      "weight": 1
     },
     {
@@ -4681,13 +4699,13 @@
      "item": "Upgrader7Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.05
     },
     {
      "item": "Upgrader7Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.025
     }
    ]
   },
@@ -4764,37 +4782,31 @@
      "weight": 1
     },
     {
-     "item": "Coins",
-     "min": 15,
-     "max": 35,
-     "weight": 1
-    },
-    {
      "item": "Obsidian",
      "min": 1,
      "max": 5,
      "weight": 1
     },
     {
-     "item": "Upgrader3Armor",
+     "item": "Upgrader2Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.2
+    },
+    {
+     "item": "Upgrader2Armor",
      "min": 1,
      "max": 1,
      "weight": 0.1
     },
     {
+     "item": "Upgrader3Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
      "item": "Upgrader3Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader4Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader4Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -4885,7 +4897,7 @@
   },
   "contains": {
    "min": 3,
-   "max": 5,
+   "max": 6,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -4938,25 +4950,25 @@
      "weight": 0.2
     },
     {
-     "item": "Upgrader3Armor",
+     "item": "Upgrader2Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.2
+    },
+    {
+     "item": "Upgrader2Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.1
     },
     {
+     "item": "Upgrader3Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
      "item": "Upgrader3Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader4Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader4Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -5056,6 +5068,30 @@
      "min": 1,
      "max": 1,
      "weight": 0.1
+    },
+    {
+     "item": "Upgrader3Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
+    },
+    {
+     "item": "Upgrader3Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader4Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader4Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.01
     }
    ]
   },
@@ -5212,25 +5248,25 @@
      "weight": 2
     },
     {
-     "item": "Upgrader2Armor",
+     "item": "Upgrader1Armor",
      "min": 1,
      "max": 1,
      "weight": 0.1
     },
     {
-     "item": "Upgrader2Weapon",
+     "item": "Upgrader1Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader3Armor",
+     "item": "Upgrader2Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
-     "item": "Upgrader3Weapon",
+     "item": "Upgrader2Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -5346,25 +5382,25 @@
      "weight": 0.5
     },
     {
-     "item": "Upgrader2Armor",
+     "item": "Upgrader1Armor",
      "min": 1,
      "max": 1,
      "weight": 0.1
     },
     {
-     "item": "Upgrader2Weapon",
+     "item": "Upgrader1Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader3Armor",
+     "item": "Upgrader2Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
-     "item": "Upgrader3Weapon",
+     "item": "Upgrader2Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -5471,25 +5507,25 @@
      "weight": 0.2
     },
     {
-     "item": "Upgrader1Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader1Weapon",
+     "item": "Upgrader0Armor",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader2Armor",
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
+    },
+    {
+     "item": "Upgrader1Armor",
      "min": 1,
      "max": 1,
      "weight": 0.01
     },
     {
-     "item": "Upgrader2Weapon",
+     "item": "Upgrader1Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -11671,7 +11707,7 @@
  },
  {
   "id": "darkwood_beam_67",
-  "name": "$piece_darkwoodbeam67",
+  "name": "Darkwood Beam 67°",
   "description": "Intricate designs run along this support structure.",
   "icon": "darkwood_beam_67",
   "enabled": true,
@@ -18656,7 +18692,7 @@
     "perLevel": 1
    },
    {
-    "item": "TrophyCharredMelee",
+    "item": "Charredskull",
     "amount": 5,
     "perLevel": 1
    },
@@ -18694,7 +18730,7 @@
      "amount": 10
     },
     {
-     "item": "TrophyCharredMelee",
+     "item": "Charredskull",
      "amount": 5
     },
     {
@@ -25443,7 +25479,7 @@
  {
   "id": "scale_halfwall_1x2",
   "name": "Scalewood Half Wall",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_2x1",
   "enabled": true,
   "category": "DeepNorth",
@@ -25490,7 +25526,7 @@
  {
   "id": "scale_quarterwall_1x1",
   "name": "Scalewood Quarter Wall",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_1x1",
   "enabled": true,
   "category": "DeepNorth",
@@ -25537,7 +25573,7 @@
  {
   "id": "scale_wall_2x2",
   "name": "Scalewood Wall",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_2x2",
   "enabled": true,
   "category": "DeepNorth",
@@ -25584,7 +25620,7 @@
  {
   "id": "scale_wall_roof_26",
   "name": "Scalewood Wall 26° Left",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_26",
   "enabled": true,
   "category": "DeepNorth",
@@ -25631,7 +25667,7 @@
  {
   "id": "scale_wall_roof_26_flipped",
   "name": "Scalewood Wall 26° Right",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_26_flipped",
   "enabled": true,
   "category": "DeepNorth",
@@ -25678,7 +25714,7 @@
  {
   "id": "scale_wall_roof_26_upsidedown",
   "name": "Scalewood Wall 26° Right (Inverted)",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_26_upsidedown",
   "enabled": true,
   "category": "DeepNorth",
@@ -25725,7 +25761,7 @@
  {
   "id": "scale_wall_roof_26_upsidedown_flipped",
   "name": "Scalewood Wall 26° Left (Inverted)",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_26_upsidedown_flipped",
   "enabled": true,
   "category": "DeepNorth",
@@ -25772,7 +25808,7 @@
  {
   "id": "scale_wall_roof_45",
   "name": "Scalewood Wall 45° Left",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_45",
   "enabled": true,
   "category": "DeepNorth",
@@ -25819,7 +25855,7 @@
  {
   "id": "scale_wall_roof_45_flipped",
   "name": "Scalewood Wall 45° Right",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_45_flipped",
   "enabled": true,
   "category": "DeepNorth",
@@ -25866,7 +25902,7 @@
  {
   "id": "scale_wall_roof_45_upsidedown",
   "name": "Scalewood Wall 45° Right (Inverted)",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_45_upsidedown",
   "enabled": true,
   "category": "DeepNorth",
@@ -25913,7 +25949,7 @@
  {
   "id": "scale_wall_roof_45_upsidedown_flipped",
   "name": "Scalewood Wall 45° Left (Inverted)",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_45_upsidedown_flipped",
   "enabled": true,
   "category": "DeepNorth",
@@ -25960,7 +25996,7 @@
  {
   "id": "scale_wall_roof_67",
   "name": "Scalewood Wall 67° Left",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_67",
   "enabled": true,
   "category": "DeepNorth",
@@ -26007,7 +26043,7 @@
  {
   "id": "scale_wall_roof_67_flipped",
   "name": "Scalewood Wall 67° Right",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_67_flipped",
   "enabled": true,
   "category": "DeepNorth",
@@ -26054,7 +26090,7 @@
  {
   "id": "scale_wall_roof_67_upsidedown",
   "name": "Scalewood Wall 67° Right (Inverted)",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_67_upsidedown",
   "enabled": true,
   "category": "DeepNorth",
@@ -26101,7 +26137,7 @@
  {
   "id": "scale_wall_roof_67_upsidedown_flipped",
   "name": "Scalewood Wall 67° Left (Inverted)",
-  "description": "The overlapping wood of these walls provide excellent protection against the elements.",
+  "description": "The overlapping wood of these walls provides excellent protection against the elements.",
   "icon": "scale_wall_roof_67_upsidedown_flipped",
   "enabled": true,
   "category": "DeepNorth",
@@ -30466,6 +30502,7 @@
   "category": "BuildingWorkbench",
   "tags": [
    "Building",
+   "Walls",
    "Architecture"
   ],
   "tools": [

@@ -143,7 +143,7 @@ namespace Mimir.Dumper
             Write(Path.Combine(Path.GetDirectoryName(dir), "room_themes.json"), themes);
 
             var usedFiles = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            foreach (var room in rooms.Where(x => x != null && x.m_prefab.IsValid).OrderBy(x => x.m_prefab.Name, StringComparer.Ordinal))
+            foreach (var room in rooms.Where(x => x != null && x.m_prefab.IsValid).OrderBy(x => x.m_prefab.name, StringComparer.Ordinal))
             {
                 var data = room;
                 if (WriteSoftReference(dir, usedFiles, room.m_prefab, w =>
@@ -159,10 +159,10 @@ namespace Mimir.Dumper
         {
             if (sr.Load() != LoadResult.Succeeded || sr.Asset == null)
             {
-                r.Warnings.Add("could not load " + sr.Name);
+                r.Warnings.Add("could not load " + sr.name);
                 return false;
             }
-            try { WriteGameObject(dir, usedFiles, sr.Asset, extra, sr.Name, true); DrainSubPrefabs(r); }
+            try { WriteGameObject(dir, usedFiles, sr.Asset, extra, sr.name, true); DrainSubPrefabs(r); }
             finally { sr.Release(); }
             return true;
         }

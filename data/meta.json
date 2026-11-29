@@ -1,7 +1,7 @@
 {
- "gameVersion": "1.0.21",
- "networkVersion": 41,
- "dumperVersion": "0.5.0",
+ "gameVersion": "1.0.31",
+ "networkVersion": 42,
+ "dumperVersion": "0.5.1",
  "steamBuildId": "26266951",
  "pieceTags": [
   "Misc.",
@@ -27,15 +27,15 @@
  ],
  "counts": {
   "items": 1519,
-  "recipes": 481,
+  "recipes": 483,
   "creatures": 161,
-  "spawns": 437,
+  "spawns": 438,
   "pieces": 545,
   "processing": 105,
-  "sources": 619,
+  "sources": 620,
   "locations": 186,
   "rooms": 279,
-  "alt_biomes": 32,
+  "alt_biomes": 35,
   "status_effects": 97
  },
  "unresolvedTokens": [
@@ -68,7 +68,6 @@
   "piece_ancientmetalstack",
   "piece_ancientmetalstack_description",
   "piece_armorstand_male",
-  "piece_darkwoodbeam67",
   "tool_sled",
   "tool_sled_description"
  ],

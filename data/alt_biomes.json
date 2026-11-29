@@ -43,9 +43,6 @@
   "height": [
    30,
    10000
-  ],
-  "vegetation": [
-   "deepnorth_lantern_standing"
   ]
  },
  {
@@ -115,7 +112,7 @@
   "max": 5,
   "minDistance": 1900,
   "size": [
-   66,
+   99,
    299
   ],
   "height": [
@@ -157,7 +154,8 @@
   ],
   "incompatible": [
    "Bones",
-   "Dark Meadows"
+   "Dark Meadows",
+   "Greyling Meadows"
   ],
   "spawns": [
    "Boar",
@@ -338,7 +336,7 @@
   "max": 5,
   "minDistance": 500,
   "size": [
-   33,
+   99,
    199
   ],
   "height": [
@@ -441,6 +439,9 @@
   "height": [
    30,
    10000
+  ],
+  "incompatible": [
+   "Thistle Black Forest"
   ],
   "vegetation": [
    "BlueberryBush"
@@ -712,8 +713,8 @@
   "max": 2,
   "minDistance": 2000,
   "size": [
-   66,
-   199
+   99,
+   299
   ],
   "height": [
    30,
@@ -765,6 +766,9 @@
   "blocksSpawns": [
    "Lox",
    "Goblin"
+  ],
+  "vegetation": [
+   "lox_ribs"
   ],
   "blocksVegetation": [
    "Birch2_aut",
@@ -925,6 +929,73 @@
   ],
   "spawns": [
    "SeekerBrood"
+  ]
+ },
+ {
+  "id": "Thistle",
+  "biomes": [
+   "Swamp",
+   "BlackForest"
+  ],
+  "chance": 20.0,
+  "min": 1,
+  "max": 2,
+  "minDistance": 500,
+  "size": [
+   33,
+   99
+  ],
+  "height": [
+   30,
+   10000
+  ],
+  "vegetation": [
+   "Pickable_Thistle"
+  ]
+ },
+ {
+  "id": "Greyling Meadows",
+  "biomes": [
+   "Meadows"
+  ],
+  "chance": 20.0,
+  "min": 1,
+  "max": 3,
+  "minDistance": 500,
+  "size": [
+   59,
+   199
+  ],
+  "height": [
+   30,
+   10000
+  ],
+  "incompatible": [
+   "Peaceful Meadows"
+  ],
+  "spawns": [
+   "Greyling"
+  ]
+ },
+ {
+  "id": "Statue Swamp",
+  "biomes": [
+   "Swamp"
+  ],
+  "chance": 20.0,
+  "min": 1,
+  "max": 3,
+  "minDistance": 750,
+  "size": [
+   33,
+   199
+  ],
+  "height": [
+   30,
+   10000
+  ],
+  "vegetation": [
+   "StatueEvil"
   ]
  }
 ]

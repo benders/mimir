@@ -8663,6 +8663,15 @@
   ]
  },
  {
+  "id": "Pickable_Forestlantern",
+  "kind": "pickable",
+  "pickable": {
+   "item": "Lantern_DN",
+   "amount": 1,
+   "respawnMinutes": 60
+  }
+ },
+ {
   "id": "Pickable_FrostCoreHanger",
   "kind": "pickable",
   "pickable": {
@@ -10654,7 +10663,7 @@
  {
   "id": "Rock_7_deepnorth",
   "kind": "destructible",
-  "health": 200,
+  "health": 100,
   "damageModifiers": {
    "blunt": "Immune",
    "slash": "Immune",
@@ -10694,7 +10703,7 @@
  {
   "id": "Rock_7_meadows",
   "kind": "destructible",
-  "health": 200,
+  "health": 50,
   "damageModifiers": {
    "blunt": "Immune",
    "slash": "Immune",
@@ -14063,16 +14072,7 @@
      "weight": 1
     }
    ]
-  },
-  "biomes": [
-   "Meadows",
-   "Swamp",
-   "Mountain",
-   "BlackForest",
-   "Plains",
-   "DeepNorth",
-   "Mistlands"
-  ]
+  }
  },
  {
   "id": "dungeon_sunkencrypt_irongate_rusty",
@@ -17256,6 +17256,9 @@
     }
    ]
   },
+  "biomes": [
+   "Plains"
+  ],
   "locations": [
    {
     "location": "Hildir_cave",
@@ -17760,7 +17763,10 @@
  {
   "id": "prop_Tankard",
   "kind": "destructible",
-  "health": 10,
+  "health": 50,
+  "damageModifiers": {
+   "chop": "Weak"
+  },
   "drops": {
    "min": 1,
    "max": 1,
@@ -18088,7 +18094,10 @@
  {
   "id": "prop_itemstand",
   "kind": "destructible",
-  "health": 10,
+  "health": 50,
+  "damageModifiers": {
+   "chop": "Weak"
+  },
   "drops": {
    "min": 1,
    "max": 1,
@@ -18117,7 +18126,10 @@
  {
   "id": "prop_itemstand_TrophyDraugrElite",
   "kind": "destructible",
-  "health": 10,
+  "health": 50,
+  "damageModifiers": {
+   "chop": "Weak"
+  },
   "drops": {
    "min": 1,
    "max": 1,
@@ -18153,7 +18165,10 @@
  {
   "id": "prop_itemstand_TrophyGoblinBrute",
   "kind": "destructible",
-  "health": 10,
+  "health": 50,
+  "damageModifiers": {
+   "chop": "Weak"
+  },
   "drops": {
    "min": 1,
    "max": 1,
@@ -18177,7 +18192,10 @@
  {
   "id": "prop_itemstand_TrophyGoblinShaman",
   "kind": "destructible",
-  "health": 10,
+  "health": 50,
+  "damageModifiers": {
+   "chop": "Weak"
+  },
   "drops": {
    "min": 1,
    "max": 1,
@@ -18213,7 +18231,10 @@
  {
   "id": "prop_itemstand_TrophyGreydwarf",
   "kind": "destructible",
-  "health": 10,
+  "health": 50,
+  "damageModifiers": {
+   "chop": "Weak"
+  },
   "drops": {
    "min": 1,
    "max": 1,
@@ -18249,7 +18270,10 @@
  {
   "id": "prop_itemstand_TrophyGreydwarfBrute",
   "kind": "destructible",
-  "health": 10,
+  "health": 50,
+  "damageModifiers": {
+   "chop": "Weak"
+  },
   "drops": {
    "min": 1,
    "max": 1,
@@ -18273,7 +18297,10 @@
  {
   "id": "prop_itemstand_TrophySeekerBrute",
   "kind": "destructible",
-  "health": 10,
+  "health": 50,
+  "damageModifiers": {
+   "chop": "Weak"
+  },
   "drops": {
    "min": 1,
    "max": 1,
@@ -20358,7 +20385,7 @@
   "name": "Log"
  },
  {
-  "id": "container_ancient_chest_84ed93",
+  "id": "container_ancient_chest_d8e1f5",
   "kind": "container",
   "name": "Ancient Chest",
   "drops": {
@@ -20369,8 +20396,8 @@
    "items": [
     {
      "item": "AncientCoin",
-     "min": 11,
-     "max": 55,
+     "min": 5,
+     "max": 11,
      "weight": 2
     },
     {
@@ -20383,19 +20410,19 @@
      "item": "AncientGemstoneGreen",
      "min": 1,
      "max": 1,
-     "weight": 0.5
+     "weight": 0.2
     },
     {
      "item": "AncientGemstoneOrange",
      "min": 1,
      "max": 1,
-     "weight": 0.4
+     "weight": 0.2
     },
     {
      "item": "AncientGemstonePurple",
      "min": 1,
      "max": 1,
-     "weight": 0.3
+     "weight": 0.2
     },
     {
      "item": "Copper",
@@ -20416,28 +20443,16 @@
      "weight": 1
     },
     {
-     "item": "Upgrader6Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader6Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.025
-    },
-    {
      "item": "Upgrader7Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.025
+     "weight": 0.2
     },
     {
      "item": "Upgrader7Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.0125
+     "weight": 0.1
     },
     {
      "item": "BlackCore",
@@ -20647,7 +20662,7 @@
   ]
  },
  {
-  "id": "container_charred_chest_af9c87",
+  "id": "container_charred_chest_e497dc",
   "kind": "container",
   "name": "Charred Chest",
   "drops": {
@@ -20726,7 +20741,7 @@
      "item": "Upgrader6Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.02
+     "weight": 0.04
     },
     {
      "item": "Upgrader6Weapon",
@@ -20752,7 +20767,74 @@
   ]
  },
  {
-  "id": "container_chest_0d7262",
+  "id": "container_chest_0e903d",
+  "kind": "container",
+  "name": "Chest",
+  "drops": {
+   "min": 5,
+   "max": 6,
+   "chance": 1,
+   "oneOfEach": true,
+   "items": [
+    {
+     "item": "AmberPearl",
+     "min": 2,
+     "max": 4,
+     "weight": 1
+    },
+    {
+     "item": "Chain",
+     "min": 2,
+     "max": 5,
+     "weight": 1
+    },
+    {
+     "item": "Coins",
+     "min": 11,
+     "max": 66,
+     "weight": 1
+    },
+    {
+     "item": "ChickenEgg",
+     "min": 1,
+     "max": 1,
+     "weight": 0.5
+    },
+    {
+     "item": "Upgrader3Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
+    },
+    {
+     "item": "Upgrader3Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader4Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader4Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.01
+    }
+   ]
+  },
+  "locations": [
+   {
+    "location": "Hildir_plainsfortress",
+    "dungeon": true
+   }
+  ]
+ },
+ {
+  "id": "container_chest_18df2b",
   "kind": "container",
   "name": "Chest",
   "drops": {
@@ -20807,7 +20889,7 @@
      "item": "Upgrader6Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
      "item": "Upgrader6Weapon",
@@ -20885,104 +20967,15 @@
   ]
  },
  {
-  "id": "container_chest_194b8f",
+  "id": "container_chest_29656a",
   "kind": "container",
   "name": "Chest",
   "drops": {
    "min": 3,
-   "max": 5,
+   "max": 4,
    "chance": 1,
    "oneOfEach": true,
    "items": [
-    {
-     "item": "Obsidian",
-     "min": 3,
-     "max": 9,
-     "weight": 0.5
-    },
-    {
-     "item": "SilverNecklace",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Ruby",
-     "min": 1,
-     "max": 2,
-     "weight": 0.5
-    },
-    {
-     "item": "Coins",
-     "min": 15,
-     "max": 35,
-     "weight": 1
-    },
-    {
-     "item": "Coins",
-     "min": 15,
-     "max": 35,
-     "weight": 1
-    },
-    {
-     "item": "Obsidian",
-     "min": 1,
-     "max": 5,
-     "weight": 1
-    },
-    {
-     "item": "Upgrader3Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader3Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader4Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader4Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    }
-   ]
-  },
-  "locations": [
-   {
-    "location": "Hildir_cave",
-    "dungeon": true
-   },
-   {
-    "location": "MountainCave02",
-    "dungeon": true
-   }
-  ]
- },
- {
-  "id": "container_chest_1cdea1",
-  "kind": "container",
-  "name": "Chest",
-  "drops": {
-   "min": 2,
-   "max": 3,
-   "chance": 1,
-   "oneOfEach": true,
-   "items": [
-    {
-     "item": "MaceWood",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
     {
      "item": "Feathers",
      "min": 1,
@@ -20990,7 +20983,13 @@
      "weight": 1
     },
     {
-     "item": "Torch",
+     "item": "Coins",
+     "min": 5,
+     "max": 15,
+     "weight": 1
+    },
+    {
+     "item": "Amber",
      "min": 1,
      "max": 1,
      "weight": 1
@@ -21002,21 +21001,224 @@
      "weight": 1
     },
     {
-     "item": "LeatherScraps",
+     "item": "Torch",
+     "min": 1,
+     "max": 1,
+     "weight": 1
+    },
+    {
+     "item": "Flint",
      "min": 2,
-     "max": 3,
+     "max": 4,
+     "weight": 1
+    },
+    {
+     "item": "MaceWood",
+     "min": 1,
+     "max": 1,
      "weight": 1
     }
    ]
   },
   "locations": [
    {
-    "location": "CombatRuin01"
+    "location": "WoodVillage1",
+    "dungeon": true,
+    "rooms": [
+     {
+      "room": "meadowsvillage_greathall"
+     }
+    ]
+   },
+   {
+    "location": "WoodVillage2",
+    "dungeon": true,
+    "rooms": [
+     {
+      "room": "meadowsvillage_greathall"
+     }
+    ]
    }
   ]
  },
  {
-  "id": "container_chest_1f748a",
+  "id": "container_chest_2ef01a",
+  "kind": "container",
+  "name": "Chest",
+  "drops": {
+   "min": 3,
+   "max": 5,
+   "chance": 1,
+   "oneOfEach": true,
+   "items": [
+    {
+     "item": "ArrowFire",
+     "min": 10,
+     "max": 15,
+     "weight": 1
+    },
+    {
+     "item": "Coins",
+     "min": 20,
+     "max": 50,
+     "weight": 1
+    },
+    {
+     "item": "Ruby",
+     "min": 1,
+     "max": 3,
+     "weight": 1
+    },
+    {
+     "item": "AmberPearl",
+     "min": 1,
+     "max": 2,
+     "weight": 1
+    },
+    {
+     "item": "SilverNecklace",
+     "min": 1,
+     "max": 1,
+     "weight": 1
+    },
+    {
+     "item": "KnifeWood",
+     "min": 1,
+     "max": 1,
+     "weight": 0.2
+    },
+    {
+     "item": "AxeWood",
+     "min": 1,
+     "max": 1,
+     "weight": 0.2
+    },
+    {
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader0Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
+    }
+   ]
+  },
+  "locations": [
+   {
+    "location": "ShipSetting01",
+    "chance": 80
+   }
+  ]
+ },
+ {
+  "id": "container_chest_398422",
+  "kind": "container",
+  "name": "Chest",
+  "drops": {
+   "min": 4,
+   "max": 5,
+   "chance": 1,
+   "oneOfEach": true,
+   "items": [
+    {
+     "item": "WitheredBone",
+     "min": 1,
+     "max": 1,
+     "weight": 0.5
+    },
+    {
+     "item": "ArrowIron",
+     "min": 10,
+     "max": 15,
+     "weight": 1
+    },
+    {
+     "item": "ArrowPoison",
+     "min": 10,
+     "max": 15,
+     "weight": 1
+    },
+    {
+     "item": "Coins",
+     "min": 20,
+     "max": 60,
+     "weight": 1
+    },
+    {
+     "item": "Amber",
+     "min": 1,
+     "max": 5,
+     "weight": 1
+    },
+    {
+     "item": "AmberPearl",
+     "min": 1,
+     "max": 3,
+     "weight": 1
+    },
+    {
+     "item": "Ruby",
+     "min": 1,
+     "max": 3,
+     "weight": 1
+    },
+    {
+     "item": "Chain",
+     "min": 1,
+     "max": 3,
+     "weight": 1
+    },
+    {
+     "item": "ElderBark",
+     "min": 20,
+     "max": 30,
+     "weight": 1
+    },
+    {
+     "item": "IronScrap",
+     "min": 10,
+     "max": 20,
+     "weight": 2
+    },
+    {
+     "item": "Upgrader1Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
+    },
+    {
+     "item": "Upgrader1Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader2Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader2Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.01
+    }
+   ]
+  },
+  "locations": [
+   {
+    "location": "SunkenCrypt4",
+    "dungeon": true
+   }
+  ]
+ },
+ {
+  "id": "container_chest_5d6a8a",
   "kind": "container",
   "name": "Chest",
   "drops": {
@@ -21056,25 +21258,25 @@
      "weight": 0.2
     },
     {
-     "item": "Upgrader1Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader1Weapon",
+     "item": "Upgrader0Armor",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader2Armor",
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
+    },
+    {
+     "item": "Upgrader1Armor",
      "min": 1,
      "max": 1,
      "weight": 0.01
     },
     {
-     "item": "Upgrader2Weapon",
+     "item": "Upgrader1Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -21157,7 +21359,209 @@
   ]
  },
  {
-  "id": "container_chest_294292",
+  "id": "container_chest_69903c",
+  "kind": "container",
+  "name": "Chest",
+  "drops": {
+   "min": 3,
+   "max": 5,
+   "chance": 1,
+   "oneOfEach": true,
+   "items": [
+    {
+     "item": "WitheredBone",
+     "min": 1,
+     "max": 1,
+     "weight": 0.5
+    },
+    {
+     "item": "ArrowIron",
+     "min": 10,
+     "max": 15,
+     "weight": 1
+    },
+    {
+     "item": "ArrowPoison",
+     "min": 10,
+     "max": 15,
+     "weight": 1
+    },
+    {
+     "item": "Coins",
+     "min": 20,
+     "max": 60,
+     "weight": 1
+    },
+    {
+     "item": "Amber",
+     "min": 1,
+     "max": 5,
+     "weight": 1
+    },
+    {
+     "item": "AmberPearl",
+     "min": 1,
+     "max": 3,
+     "weight": 1
+    },
+    {
+     "item": "Ruby",
+     "min": 1,
+     "max": 3,
+     "weight": 1
+    },
+    {
+     "item": "Chain",
+     "min": 1,
+     "max": 1,
+     "weight": 1
+    },
+    {
+     "item": "ElderBark",
+     "min": 20,
+     "max": 30,
+     "weight": 1
+    },
+    {
+     "item": "SledgeWood",
+     "min": 1,
+     "max": 1,
+     "weight": 0.5
+    },
+    {
+     "item": "Upgrader1Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
+    },
+    {
+     "item": "Upgrader1Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader2Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader2Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.01
+    }
+   ]
+  },
+  "locations": [
+   {
+    "location": "Grave1",
+    "chance": 50
+   },
+   {
+    "location": "SwampRuin1",
+    "chance": 25.1
+   },
+   {
+    "location": "SwampRuin2",
+    "chance": 25.1
+   }
+  ]
+ },
+ {
+  "id": "container_chest_756745",
+  "kind": "container",
+  "name": "Chest",
+  "drops": {
+   "min": 3,
+   "max": 5,
+   "chance": 1,
+   "oneOfEach": true,
+   "items": [
+    {
+     "item": "Wood",
+     "min": 10,
+     "max": 30,
+     "weight": 0.5
+    },
+    {
+     "item": "Stone",
+     "min": 10,
+     "max": 30,
+     "weight": 0.5
+    },
+    {
+     "item": "Ruby",
+     "min": 1,
+     "max": 2,
+     "weight": 1
+    },
+    {
+     "item": "Coins",
+     "min": 20,
+     "max": 50,
+     "weight": 1
+    },
+    {
+     "item": "DeerHide",
+     "min": 2,
+     "max": 4,
+     "weight": 1
+    },
+    {
+     "item": "BoneFragments",
+     "min": 10,
+     "max": 15,
+     "weight": 1
+    },
+    {
+     "item": "LeatherScraps",
+     "min": 3,
+     "max": 5,
+     "weight": 1
+    },
+    {
+     "item": "SilverNecklace",
+     "min": 1,
+     "max": 1,
+     "weight": 0.2
+    },
+    {
+     "item": "Upgrader0Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
+    },
+    {
+     "item": "Upgrader1Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.01
+    },
+    {
+     "item": "Upgrader1Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.01
+    }
+   ]
+  },
+  "locations": [
+   {
+    "location": "TrollCave02",
+    "chance": 93.8
+   }
+  ]
+ },
+ {
+  "id": "container_chest_9575bd",
   "kind": "container",
   "name": "Chest",
   "drops": {
@@ -21209,16 +21613,16 @@
      "weight": 0.05
     },
     {
-     "item": "Upgrader7Armor",
+     "item": "Upgrader6Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.1
     },
     {
-     "item": "Upgrader7Weapon",
+     "item": "Upgrader6Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.1
     }
    ]
   },
@@ -21228,37 +21632,11 @@
    },
    {
     "location": "LumberCamp"
-   },
-   {
-    "location": "NorthVillage",
-    "dungeon": true,
-    "rooms": [
-     {
-      "room": "northvillage_granary"
-     },
-     {
-      "room": "northvillage_house1"
-     },
-     {
-      "room": "northvillage_house2"
-     },
-     {
-      "room": "northvillage_tower"
-     }
-    ]
-   },
-   {
-    "location": "ShipSetting02",
-    "chance": 50
-   },
-   {
-    "location": "ShipSetting03",
-    "chance": 87.5
    }
   ]
  },
  {
-  "id": "container_chest_32e6eb",
+  "id": "container_chest_9b8063",
   "kind": "container",
   "name": "Chest",
   "drops": {
@@ -21268,148 +21646,77 @@
    "oneOfEach": true,
    "items": [
     {
-     "item": "Barley",
-     "min": 2,
-     "max": 4,
-     "weight": 0.5
-    },
-    {
-     "item": "BlackMetalScrap",
-     "min": 2,
-     "max": 5,
-     "weight": 1
-    },
-    {
-     "item": "Needle",
-     "min": 2,
-     "max": 5,
+     "item": "Feathers",
+     "min": 1,
+     "max": 3,
      "weight": 1
     },
     {
      "item": "Coins",
-     "min": 10,
-     "max": 40,
+     "min": 5,
+     "max": 15,
      "weight": 1
     },
     {
-     "item": "SharpeningStone",
+     "item": "Amber",
      "min": 1,
      "max": 1,
-     "weight": 0.1
+     "weight": 1
     },
     {
-     "item": "AtgeirWood",
-     "min": 1,
-     "max": 1,
-     "weight": 0.2
+     "item": "ArrowFlint",
+     "min": 10,
+     "max": 20,
+     "weight": 1
     },
     {
-     "item": "Upgrader4Armor",
+     "item": "Torch",
      "min": 1,
      "max": 1,
-     "weight": 0.1
+     "weight": 1
     },
     {
-     "item": "Upgrader4Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
+     "item": "Flint",
+     "min": 2,
+     "max": 4,
+     "weight": 1
     },
     {
-     "item": "Upgrader5Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader5Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
+     "item": "MaceWood",
+     "min": 2,
+     "max": 4,
+     "weight": 1
     }
    ]
   },
   "locations": [
    {
-    "location": "GoblinCamp2",
+    "location": "WoodVillage1",
     "dungeon": true,
     "rooms": [
      {
-      "room": "gobvill_crafting"
-     },
-     {
-      "room": "gobvill_hut02"
-     },
-     {
-      "room": "gobvill_hut03"
-     },
-     {
-      "room": "gobvill_tent02"
-     },
-     {
-      "room": "gobvill_tent1"
+      "room": "meadowsvillage_greathall"
      }
     ]
    },
    {
-    "location": "GoblinCamp2_1",
+    "location": "WoodVillage2",
     "dungeon": true,
     "rooms": [
      {
-      "room": "gobvill_crafting"
-     },
-     {
-      "room": "gobvill_hut02"
-     },
-     {
-      "room": "gobvill_hut03"
-     },
-     {
-      "room": "gobvill_tent02"
-     },
-     {
-      "room": "gobvill_tent1"
+      "room": "meadowsvillage_greathall"
      }
     ]
-   },
-   {
-    "location": "GoblinHut02",
-    "chance": 30
-   },
-   {
-    "location": "GoblinHut03",
-    "chance": 30
-   },
-   {
-    "location": "Hildir_plainsfortress",
-    "dungeon": true
-   },
-   {
-    "location": "Ruin3"
-   },
-   {
-    "location": "StoneHouse1_heath"
-   },
-   {
-    "location": "StoneHouse5_heath"
-   },
-   {
-    "location": "StoneTower1",
-    "chance": 50
-   },
-   {
-    "location": "StoneTower3",
-    "chance": 50
    }
   ]
  },
  {
-  "id": "container_chest_39904f",
+  "id": "container_chest_9f5cd8",
   "kind": "container",
   "name": "Chest",
   "drops": {
-   "min": 2,
-   "max": 3,
+   "min": 3,
+   "max": 4,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -21453,25 +21760,13 @@
      "item": "Upgrader0Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.1
+     "weight": 0.05
     },
     {
      "item": "Upgrader0Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader1Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader1Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
+     "weight": 0.025
     }
    ]
   },
@@ -21557,11 +21852,11 @@
   ]
  },
  {
-  "id": "container_chest_3f3cf6",
+  "id": "container_chest_a3262b",
   "kind": "container",
   "name": "Chest",
   "drops": {
-   "min": 2,
+   "min": 3,
    "max": 4,
    "chance": 1,
    "oneOfEach": true,
@@ -21569,91 +21864,73 @@
     {
      "item": "Feathers",
      "min": 1,
-     "max": 10,
-     "weight": 1
-    },
-    {
-     "item": "ArrowFlint",
-     "min": 5,
-     "max": 10,
-     "weight": 1
-    },
-    {
-     "item": "Ruby",
-     "min": 1,
-     "max": 2,
+     "max": 3,
      "weight": 1
     },
     {
      "item": "Coins",
-     "min": 10,
-     "max": 30,
+     "min": 5,
+     "max": 15,
      "weight": 1
     },
     {
      "item": "Amber",
      "min": 1,
-     "max": 3,
+     "max": 1,
      "weight": 1
     },
     {
-     "item": "SilverNecklace",
-     "min": 1,
-     "max": 1,
-     "weight": 0.2
+     "item": "ArrowFlint",
+     "min": 10,
+     "max": 20,
+     "weight": 1
     },
     {
-     "item": "Upgrader1Armor",
+     "item": "Torch",
      "min": 1,
      "max": 1,
-     "weight": 0.1
+     "weight": 1
     },
     {
-     "item": "Upgrader1Weapon",
+     "item": "Flint",
+     "min": 2,
+     "max": 4,
+     "weight": 1
+    },
+    {
+     "item": "AxeHead2",
+     "min": 1,
+     "max": 1,
+     "weight": 2
+    },
+    {
+     "item": "Upgrader0Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader2Armor",
+     "item": "Upgrader0Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader2Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
+     "weight": 0.025
     }
    ]
   },
   "locations": [
    {
-    "location": "Crypt2",
-    "dungeon": true
-   },
-   {
-    "location": "Crypt3",
-    "dungeon": true
-   },
-   {
-    "location": "Crypt4",
-    "dungeon": true
-   },
-   {
-    "location": "Hildir_crypt",
-    "dungeon": true
+    "location": "WoodHouse2",
+    "chance": 50
    }
   ]
  },
  {
-  "id": "container_chest_469dd9",
+  "id": "container_chest_ac531d",
   "kind": "container",
   "name": "Chest",
   "drops": {
-   "min": 2,
-   "max": 3,
+   "min": 3,
+   "max": 4,
    "chance": 1,
    "oneOfEach": true,
    "items": [
@@ -21698,323 +21975,24 @@
      "min": 1,
      "max": 1,
      "weight": 2
+    },
+    {
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader0Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
     }
    ]
   },
   "locations": [
    {
     "location": "WoodHouse6"
-   }
-  ]
- },
- {
-  "id": "container_chest_5e70b4",
-  "kind": "container",
-  "name": "Chest",
-  "drops": {
-   "min": 5,
-   "max": 6,
-   "chance": 1,
-   "oneOfEach": true,
-   "items": [
-    {
-     "item": "AmberPearl",
-     "min": 2,
-     "max": 4,
-     "weight": 1
-    },
-    {
-     "item": "Chain",
-     "min": 2,
-     "max": 5,
-     "weight": 1
-    },
-    {
-     "item": "Coins",
-     "min": 11,
-     "max": 66,
-     "weight": 1
-    },
-    {
-     "item": "ChickenEgg",
-     "min": 1,
-     "max": 1,
-     "weight": 0.5
-    },
-    {
-     "item": "Upgrader4Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader4Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader5Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader5Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    }
-   ]
-  },
-  "locations": [
-   {
-    "location": "Hildir_plainsfortress",
-    "dungeon": true
-   }
-  ]
- },
- {
-  "id": "container_chest_87dfbe",
-  "kind": "container",
-  "name": "Chest",
-  "drops": {
-   "min": 3,
-   "max": 5,
-   "chance": 1,
-   "oneOfEach": true,
-   "items": [
-    {
-     "item": "OnionSeeds",
-     "min": 3,
-     "max": 9,
-     "weight": 1
-    },
-    {
-     "item": "Amber",
-     "min": 1,
-     "max": 6,
-     "weight": 1
-    },
-    {
-     "item": "Coins",
-     "min": 46,
-     "max": 96,
-     "weight": 1
-    },
-    {
-     "item": "AmberPearl",
-     "min": 2,
-     "max": 5,
-     "weight": 1
-    },
-    {
-     "item": "Ruby",
-     "min": 1,
-     "max": 2,
-     "weight": 1
-    },
-    {
-     "item": "Obsidian",
-     "min": 5,
-     "max": 10,
-     "weight": 1
-    },
-    {
-     "item": "ArrowFrost",
-     "min": 5,
-     "max": 10,
-     "weight": 1
-    },
-    {
-     "item": "BattleaxeWood",
-     "min": 1,
-     "max": 1,
-     "weight": 0.2
-    },
-    {
-     "item": "Upgrader3Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader3Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader4Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader4Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    }
-   ]
-  },
-  "locations": [
-   {
-    "location": "AbandonedLogCabin02",
-    "chance": 94
-   },
-   {
-    "location": "AbandonedLogCabin03"
-   },
-   {
-    "location": "AbandonedLogCabin04"
-   },
-   {
-    "location": "MountainWell1",
-    "chance": 75
-   },
-   {
-    "location": "StoneTowerRuins04",
-    "chance": 86.4
-   },
-   {
-    "location": "StoneTowerRuins05",
-    "chance": 50
-   },
-   {
-    "location": "StoneTowerRuins05_leet"
-   }
-  ]
- },
- {
-  "id": "container_chest_8afd68",
-  "kind": "container",
-  "name": "Chest",
-  "drops": {
-   "min": 2,
-   "max": 4,
-   "chance": 1,
-   "oneOfEach": true,
-   "items": [
-    {
-     "item": "Feathers",
-     "min": 5,
-     "max": 10,
-     "weight": 1
-    },
-    {
-     "item": "ArrowObsidian",
-     "min": 5,
-     "max": 10,
-     "weight": 1
-    },
-    {
-     "item": "SilverNecklace",
-     "min": 1,
-     "max": 1,
-     "weight": 0.5
-    },
-    {
-     "item": "Coins",
-     "min": 66,
-     "max": 99,
-     "weight": 1
-    },
-    {
-     "item": "GoblinTotem",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    }
-   ]
-  },
-  "locations": [
-   {
-    "location": "StoneHenge1",
-    "chance": 50
-   },
-   {
-    "location": "StoneHenge2",
-    "chance": 50
-   },
-   {
-    "location": "StoneHenge3",
-    "chance": 50
-   }
-  ]
- },
- {
-  "id": "container_chest_9575bd",
-  "kind": "container",
-  "name": "Chest",
-  "drops": {
-   "min": 3,
-   "max": 4,
-   "chance": 1,
-   "oneOfEach": true,
-   "items": [
-    {
-     "item": "ArrowCharred",
-     "min": 5,
-     "max": 11,
-     "weight": 1
-    },
-    {
-     "item": "BoltCharred",
-     "min": 5,
-     "max": 11,
-     "weight": 1
-    },
-    {
-     "item": "Coins",
-     "min": 22,
-     "max": 99,
-     "weight": 1
-    },
-    {
-     "item": "Torch",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    },
-    {
-     "item": "Feathers",
-     "min": 5,
-     "max": 13,
-     "weight": 1
-    },
-    {
-     "item": "Upgrader6Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader6Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader6Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader6Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    }
-   ]
-  },
-  "locations": [
-   {
-    "location": "DN_hut01"
-   },
-   {
-    "location": "LumberCamp"
    }
   ]
  },
@@ -22120,263 +22098,83 @@
   ]
  },
  {
-  "id": "container_chest_ae37e9",
-  "kind": "container",
-  "name": "Chest",
-  "drops": {
-   "min": 2,
-   "max": 3,
-   "chance": 1,
-   "oneOfEach": true,
-   "items": [
-    {
-     "item": "Feathers",
-     "min": 1,
-     "max": 3,
-     "weight": 1
-    },
-    {
-     "item": "Coins",
-     "min": 5,
-     "max": 15,
-     "weight": 1
-    },
-    {
-     "item": "Amber",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    },
-    {
-     "item": "ArrowFlint",
-     "min": 10,
-     "max": 20,
-     "weight": 1
-    },
-    {
-     "item": "Torch",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    },
-    {
-     "item": "Flint",
-     "min": 2,
-     "max": 4,
-     "weight": 1
-    },
-    {
-     "item": "MaceWood",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    }
-   ]
-  },
-  "locations": [
-   {
-    "location": "WoodVillage1",
-    "dungeon": true,
-    "rooms": [
-     {
-      "room": "meadowsvillage_greathall"
-     }
-    ]
-   },
-   {
-    "location": "WoodVillage2",
-    "dungeon": true,
-    "rooms": [
-     {
-      "room": "meadowsvillage_greathall"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "container_chest_b595e4",
+  "id": "container_chest_adcb0a",
   "kind": "container",
   "name": "Chest",
   "drops": {
    "min": 3,
-   "max": 5,
+   "max": 4,
    "chance": 1,
    "oneOfEach": true,
    "items": [
     {
-     "item": "WitheredBone",
-     "min": 1,
-     "max": 1,
+     "item": "Barley",
+     "min": 2,
+     "max": 4,
      "weight": 0.5
     },
     {
-     "item": "ArrowIron",
-     "min": 10,
-     "max": 15,
+     "item": "BlackMetalScrap",
+     "min": 2,
+     "max": 5,
      "weight": 1
     },
     {
-     "item": "ArrowPoison",
+     "item": "Needle",
+     "min": 1,
+     "max": 3,
+     "weight": 0.5
+    },
+    {
+     "item": "ArrowObsidian",
      "min": 10,
      "max": 15,
      "weight": 1
     },
     {
      "item": "Coins",
-     "min": 20,
-     "max": 60,
+     "min": 10,
+     "max": 40,
      "weight": 1
     },
     {
-     "item": "Amber",
-     "min": 1,
-     "max": 5,
+     "item": "ArrowPoison",
+     "min": 5,
+     "max": 10,
      "weight": 1
     },
     {
-     "item": "AmberPearl",
-     "min": 1,
-     "max": 3,
-     "weight": 1
-    },
-    {
-     "item": "Ruby",
-     "min": 1,
-     "max": 3,
-     "weight": 1
-    },
-    {
-     "item": "Chain",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    },
-    {
-     "item": "ElderBark",
-     "min": 20,
-     "max": 30,
-     "weight": 1
-    },
-    {
-     "item": "SledgeWood",
-     "min": 1,
-     "max": 1,
-     "weight": 0.5
-    },
-    {
-     "item": "Upgrader2Armor",
+     "item": "SharpeningStone",
      "min": 1,
      "max": 1,
      "weight": 0.1
     },
     {
-     "item": "Upgrader2Weapon",
+     "item": "AtgeirWood",
      "min": 1,
      "max": 1,
-     "weight": 0.05
+     "weight": 0.1
     },
     {
      "item": "Upgrader3Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.1
     },
     {
      "item": "Upgrader3Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.01
-    }
-   ]
-  },
-  "locations": [
-   {
-    "location": "Grave1",
-    "chance": 50
-   },
-   {
-    "location": "SwampRuin1",
-    "chance": 25.1
-   },
-   {
-    "location": "SwampRuin2",
-    "chance": 25.1
-   }
-  ]
- },
- {
-  "id": "container_chest_b98761",
-  "kind": "container",
-  "name": "Chest",
-  "drops": {
-   "min": 2,
-   "max": 3,
-   "chance": 1,
-   "oneOfEach": true,
-   "items": [
-    {
-     "item": "ArrowFire",
-     "min": 10,
-     "max": 15,
-     "weight": 1
-    },
-    {
-     "item": "Coins",
-     "min": 20,
-     "max": 50,
-     "weight": 1
-    },
-    {
-     "item": "Ruby",
-     "min": 1,
-     "max": 3,
-     "weight": 1
-    },
-    {
-     "item": "AmberPearl",
-     "min": 1,
-     "max": 2,
-     "weight": 1
-    },
-    {
-     "item": "SilverNecklace",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    },
-    {
-     "item": "KnifeWood",
-     "min": 1,
-     "max": 1,
-     "weight": 0.2
-    },
-    {
-     "item": "AxeWood",
-     "min": 1,
-     "max": 1,
-     "weight": 0.2
-    },
-    {
-     "item": "Upgrader0Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader0Armor",
-     "min": 1,
-     "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader1Armor",
+     "item": "Upgrader4Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
-     "item": "Upgrader1Weapon",
+     "item": "Upgrader4Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -22385,8 +22183,75 @@
   },
   "locations": [
    {
-    "location": "ShipSetting01",
-    "chance": 80
+    "location": "GoblinCamp2",
+    "dungeon": true,
+    "rooms": [
+     {
+      "room": "gobvill_crafting"
+     },
+     {
+      "room": "gobvill_hut02"
+     },
+     {
+      "room": "gobvill_hut03"
+     },
+     {
+      "room": "gobvill_tent02"
+     },
+     {
+      "room": "gobvill_tent1"
+     }
+    ]
+   },
+   {
+    "location": "GoblinCamp2_1",
+    "dungeon": true,
+    "rooms": [
+     {
+      "room": "gobvill_crafting"
+     },
+     {
+      "room": "gobvill_hut02"
+     },
+     {
+      "room": "gobvill_hut03"
+     },
+     {
+      "room": "gobvill_tent02"
+     },
+     {
+      "room": "gobvill_tent1"
+     }
+    ]
+   },
+   {
+    "location": "GoblinHut02",
+    "chance": 30
+   },
+   {
+    "location": "GoblinHut03",
+    "chance": 30
+   },
+   {
+    "location": "Hildir_plainsfortress",
+    "dungeon": true
+   },
+   {
+    "location": "Ruin3"
+   },
+   {
+    "location": "StoneHouse1_heath"
+   },
+   {
+    "location": "StoneHouse5_heath"
+   },
+   {
+    "location": "StoneTower1",
+    "chance": 50
+   },
+   {
+    "location": "StoneTower3",
+    "chance": 50
    }
   ]
  },
@@ -22529,7 +22394,189 @@
   ]
  },
  {
-  "id": "container_chest_c4dbb3",
+  "id": "container_chest_cf6829",
+  "kind": "container",
+  "name": "Chest",
+  "drops": {
+   "min": 3,
+   "max": 4,
+   "chance": 1,
+   "oneOfEach": true,
+   "items": [
+    {
+     "item": "ArrowCharred",
+     "min": 5,
+     "max": 11,
+     "weight": 1
+    },
+    {
+     "item": "BoltCharred",
+     "min": 5,
+     "max": 11,
+     "weight": 1
+    },
+    {
+     "item": "Coins",
+     "min": 22,
+     "max": 99,
+     "weight": 1
+    },
+    {
+     "item": "Torch",
+     "min": 1,
+     "max": 1,
+     "weight": 1
+    },
+    {
+     "item": "Feathers",
+     "min": 5,
+     "max": 13,
+     "weight": 1
+    },
+    {
+     "item": "Upgrader6Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
+    },
+    {
+     "item": "Upgrader6Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader7Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader7Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.01
+    }
+   ]
+  },
+  "locations": [
+   {
+    "location": "DN_hut01"
+   },
+   {
+    "location": "LumberCamp"
+   },
+   {
+    "location": "NorthVillage",
+    "dungeon": true,
+    "rooms": [
+     {
+      "room": "northvillage_granary"
+     },
+     {
+      "room": "northvillage_house1"
+     },
+     {
+      "room": "northvillage_house2"
+     },
+     {
+      "room": "northvillage_tower"
+     }
+    ]
+   },
+   {
+    "location": "ShipSetting02",
+    "chance": 50
+   },
+   {
+    "location": "ShipSetting03",
+    "chance": 87.5
+   }
+  ]
+ },
+ {
+  "id": "container_chest_d3b7e4",
+  "kind": "container",
+  "name": "Chest",
+  "drops": {
+   "min": 2,
+   "max": 4,
+   "chance": 1,
+   "oneOfEach": true,
+   "items": [
+    {
+     "item": "Feathers",
+     "min": 5,
+     "max": 10,
+     "weight": 1
+    },
+    {
+     "item": "ArrowObsidian",
+     "min": 5,
+     "max": 10,
+     "weight": 1
+    },
+    {
+     "item": "SilverNecklace",
+     "min": 1,
+     "max": 1,
+     "weight": 0.5
+    },
+    {
+     "item": "Coins",
+     "min": 66,
+     "max": 99,
+     "weight": 1
+    },
+    {
+     "item": "GoblinTotem",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
+    },
+    {
+     "item": "Upgrader3Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
+    },
+    {
+     "item": "Upgrader3Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader4Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader4Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.01
+    }
+   ]
+  },
+  "locations": [
+   {
+    "location": "StoneHenge1",
+    "chance": 50
+   },
+   {
+    "location": "StoneHenge2",
+    "chance": 50
+   },
+   {
+    "location": "StoneHenge3",
+    "chance": 50
+   }
+  ]
+ },
+ {
+  "id": "container_chest_dd3cd7",
   "kind": "container",
   "name": "Chest",
   "drops": {
@@ -22539,16 +22586,16 @@
    "oneOfEach": true,
    "items": [
     {
-     "item": "Wood",
-     "min": 10,
-     "max": 30,
-     "weight": 0.5
+     "item": "Feathers",
+     "min": 1,
+     "max": 10,
+     "weight": 1
     },
     {
-     "item": "Stone",
-     "min": 10,
-     "max": 30,
-     "weight": 0.5
+     "item": "ArrowFlint",
+     "min": 5,
+     "max": 10,
+     "weight": 1
     },
     {
      "item": "Ruby",
@@ -22558,26 +22605,14 @@
     },
     {
      "item": "Coins",
-     "min": 20,
-     "max": 50,
-     "weight": 1
-    },
-    {
-     "item": "DeerHide",
-     "min": 2,
-     "max": 4,
-     "weight": 1
-    },
-    {
-     "item": "BoneFragments",
      "min": 10,
-     "max": 15,
+     "max": 30,
      "weight": 1
     },
     {
-     "item": "LeatherScraps",
-     "min": 3,
-     "max": 5,
+     "item": "Amber",
+     "min": 1,
+     "max": 3,
      "weight": 1
     },
     {
@@ -22587,243 +22622,95 @@
      "weight": 0.2
     },
     {
-     "item": "Upgrader1Armor",
+     "item": "Upgrader0Armor",
      "min": 1,
      "max": 1,
      "weight": 0.1
+    },
+    {
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader1Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
     },
     {
      "item": "Upgrader1Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader2Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader2Weapon",
-     "min": 1,
-     "max": 1,
      "weight": 0.01
     }
    ]
   },
   "locations": [
    {
-    "location": "TrollCave02",
-    "chance": 93.8
-   }
-  ]
- },
- {
-  "id": "container_chest_d3537e",
-  "kind": "container",
-  "name": "Chest",
-  "drops": {
-   "min": 2,
-   "max": 3,
-   "chance": 1,
-   "oneOfEach": true,
-   "items": [
-    {
-     "item": "Feathers",
-     "min": 1,
-     "max": 3,
-     "weight": 1
-    },
-    {
-     "item": "Coins",
-     "min": 5,
-     "max": 15,
-     "weight": 1
-    },
-    {
-     "item": "Amber",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    },
-    {
-     "item": "ArrowFlint",
-     "min": 10,
-     "max": 20,
-     "weight": 1
-    },
-    {
-     "item": "Torch",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    },
-    {
-     "item": "Flint",
-     "min": 2,
-     "max": 4,
-     "weight": 1
-    },
-    {
-     "item": "MaceWood",
-     "min": 2,
-     "max": 4,
-     "weight": 1
-    }
-   ]
-  },
-  "locations": [
-   {
-    "location": "WoodVillage1",
-    "dungeon": true,
-    "rooms": [
-     {
-      "room": "meadowsvillage_greathall"
-     }
-    ]
+    "location": "Crypt2",
+    "dungeon": true
    },
    {
-    "location": "WoodVillage2",
-    "dungeon": true,
-    "rooms": [
-     {
-      "room": "meadowsvillage_greathall"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "container_chest_ee7ce3",
-  "kind": "container",
-  "name": "Chest",
-  "drops": {
-   "min": 2,
-   "max": 3,
-   "chance": 1,
-   "oneOfEach": true,
-   "items": [
-    {
-     "item": "Feathers",
-     "min": 1,
-     "max": 3,
-     "weight": 1
-    },
-    {
-     "item": "Coins",
-     "min": 5,
-     "max": 15,
-     "weight": 1
-    },
-    {
-     "item": "Amber",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    },
-    {
-     "item": "ArrowFlint",
-     "min": 10,
-     "max": 20,
-     "weight": 1
-    },
-    {
-     "item": "Torch",
-     "min": 1,
-     "max": 1,
-     "weight": 1
-    },
-    {
-     "item": "Flint",
-     "min": 2,
-     "max": 4,
-     "weight": 1
-    },
-    {
-     "item": "AxeHead2",
-     "min": 1,
-     "max": 1,
-     "weight": 2
-    }
-   ]
-  },
-  "locations": [
+    "location": "Crypt3",
+    "dungeon": true
+   },
    {
-    "location": "WoodHouse2",
-    "chance": 50
+    "location": "Crypt4",
+    "dungeon": true
+   },
+   {
+    "location": "Hildir_crypt",
+    "dungeon": true
    }
   ]
  },
  {
-  "id": "container_chest_f28a8d",
+  "id": "container_chest_ead046",
   "kind": "container",
   "name": "Chest",
   "drops": {
-   "min": 4,
+   "min": 3,
    "max": 5,
    "chance": 1,
    "oneOfEach": true,
    "items": [
     {
-     "item": "WitheredBone",
-     "min": 1,
-     "max": 1,
+     "item": "Obsidian",
+     "min": 3,
+     "max": 9,
      "weight": 0.5
     },
     {
-     "item": "ArrowIron",
-     "min": 10,
-     "max": 15,
-     "weight": 1
+     "item": "SilverNecklace",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
     },
     {
-     "item": "ArrowPoison",
-     "min": 10,
-     "max": 15,
-     "weight": 1
+     "item": "Ruby",
+     "min": 1,
+     "max": 2,
+     "weight": 0.5
     },
     {
      "item": "Coins",
-     "min": 20,
-     "max": 60,
+     "min": 15,
+     "max": 35,
      "weight": 1
     },
     {
-     "item": "Amber",
+     "item": "Obsidian",
      "min": 1,
      "max": 5,
      "weight": 1
     },
     {
-     "item": "AmberPearl",
+     "item": "Upgrader2Armor",
      "min": 1,
-     "max": 3,
-     "weight": 1
-    },
-    {
-     "item": "Ruby",
-     "min": 1,
-     "max": 3,
-     "weight": 1
-    },
-    {
-     "item": "Chain",
-     "min": 1,
-     "max": 3,
-     "weight": 1
-    },
-    {
-     "item": "ElderBark",
-     "min": 20,
-     "max": 30,
-     "weight": 1
-    },
-    {
-     "item": "IronScrap",
-     "min": 10,
-     "max": 20,
-     "weight": 2
+     "max": 1,
+     "weight": 0.2
     },
     {
      "item": "Upgrader2Armor",
@@ -22832,16 +22719,10 @@
      "weight": 0.1
     },
     {
-     "item": "Upgrader2Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
      "item": "Upgrader3Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.02
     },
     {
      "item": "Upgrader3Weapon",
@@ -22853,59 +22734,93 @@
   },
   "locations": [
    {
-    "location": "SunkenCrypt4",
+    "location": "Hildir_cave",
+    "dungeon": true
+   },
+   {
+    "location": "MountainCave02",
     "dungeon": true
    }
   ]
  },
  {
-  "id": "container_dvergr_treasure_chest_00ba5d",
+  "id": "container_chest_f1313a",
   "kind": "container",
-  "name": "Dvergr Treasure Chest",
+  "name": "Chest",
   "drops": {
-   "min": 2,
-   "max": 3,
+   "min": 3,
+   "max": 6,
    "chance": 1,
    "oneOfEach": true,
    "items": [
     {
-     "item": "Coins",
-     "min": 12,
-     "max": 54,
+     "item": "OnionSeeds",
+     "min": 3,
+     "max": 9,
      "weight": 1
     },
     {
-     "item": "THSwordWood",
+     "item": "Amber",
+     "min": 1,
+     "max": 6,
+     "weight": 1
+    },
+    {
+     "item": "Coins",
+     "min": 46,
+     "max": 96,
+     "weight": 1
+    },
+    {
+     "item": "AmberPearl",
+     "min": 2,
+     "max": 5,
+     "weight": 1
+    },
+    {
+     "item": "Ruby",
+     "min": 1,
+     "max": 2,
+     "weight": 1
+    },
+    {
+     "item": "Obsidian",
+     "min": 5,
+     "max": 10,
+     "weight": 1
+    },
+    {
+     "item": "ArrowFrost",
+     "min": 5,
+     "max": 10,
+     "weight": 1
+    },
+    {
+     "item": "BattleaxeWood",
+     "min": 1,
+     "max": 1,
+     "weight": 0.2
+    },
+    {
+     "item": "Upgrader2Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.2
+    },
+    {
+     "item": "Upgrader2Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.1
     },
     {
-     "item": "Hook",
+     "item": "Upgrader3Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.5
+     "weight": 0.02
     },
     {
-     "item": "Upgrader5Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader5Weapon",
-     "min": 1,
-     "max": 1,
-     "weight": 0.05
-    },
-    {
-     "item": "Upgrader6Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.01
-    },
-    {
-     "item": "Upgrader6Weapon",
+     "item": "Upgrader3Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -22914,22 +22829,94 @@
   },
   "locations": [
    {
-    "location": "Mistlands_GuardTower1_ruined_new"
+    "location": "AbandonedLogCabin02",
+    "chance": 94
    },
    {
-    "location": "Mistlands_GuardTower1_ruined_new2"
+    "location": "AbandonedLogCabin03"
    },
    {
-    "location": "Mistlands_GuardTower3_ruined_new"
+    "location": "AbandonedLogCabin04"
    },
    {
-    "location": "Mistlands_RockSpire1",
+    "location": "MountainWell1",
     "chance": 75
+   },
+   {
+    "location": "StoneTowerRuins04",
+    "chance": 86.4
+   },
+   {
+    "location": "StoneTowerRuins05",
+    "chance": 50
+   },
+   {
+    "location": "StoneTowerRuins05_leet"
    }
   ]
  },
  {
-  "id": "container_dvergr_treasure_chest_a2ae10",
+  "id": "container_chest_f5fe75",
+  "kind": "container",
+  "name": "Chest",
+  "drops": {
+   "min": 3,
+   "max": 5,
+   "chance": 1,
+   "oneOfEach": true,
+   "items": [
+    {
+     "item": "MaceWood",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
+    },
+    {
+     "item": "Feathers",
+     "min": 1,
+     "max": 3,
+     "weight": 1
+    },
+    {
+     "item": "Torch",
+     "min": 1,
+     "max": 1,
+     "weight": 1
+    },
+    {
+     "item": "ArrowFlint",
+     "min": 10,
+     "max": 20,
+     "weight": 1
+    },
+    {
+     "item": "LeatherScraps",
+     "min": 2,
+     "max": 3,
+     "weight": 1
+    },
+    {
+     "item": "Upgrader0Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader0Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
+    }
+   ]
+  },
+  "locations": [
+   {
+    "location": "CombatRuin01"
+   }
+  ]
+ },
+ {
+  "id": "container_dvergr_treasure_chest_4f826a",
   "kind": "container",
   "name": "Dvergr Treasure Chest",
   "drops": {
@@ -22975,16 +22962,16 @@
      "weight": 1
     },
     {
-     "item": "Coins",
-     "min": 33,
-     "max": 66,
+     "item": "ArrowNeedle",
+     "min": 5,
+     "max": 15,
      "weight": 1
     },
     {
      "item": "THSwordWood",
      "min": 1,
      "max": 1,
-     "weight": 0.2
+     "weight": 0.1
     },
     {
      "item": "Hook",
@@ -22993,25 +22980,25 @@
      "weight": 0.5
     },
     {
-     "item": "Upgrader5Armor",
-     "min": 1,
-     "max": 1,
-     "weight": 0.1
-    },
-    {
-     "item": "Upgrader5Weapon",
+     "item": "Upgrader4Armor",
      "min": 1,
      "max": 1,
      "weight": 0.05
     },
     {
-     "item": "Upgrader6Armor",
+     "item": "Upgrader4Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.025
     },
     {
-     "item": "Upgrader6Weapon",
+     "item": "Upgrader5Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader5Weapon",
      "min": 1,
      "max": 1,
      "weight": 0.01
@@ -23030,7 +23017,83 @@
   ]
  },
  {
-  "id": "container_jotun_s_chest_2a6fd0",
+  "id": "container_dvergr_treasure_chest_a98d60",
+  "kind": "container",
+  "name": "Dvergr Treasure Chest",
+  "drops": {
+   "min": 3,
+   "max": 4,
+   "chance": 1,
+   "oneOfEach": true,
+   "items": [
+    {
+     "item": "Coins",
+     "min": 12,
+     "max": 54,
+     "weight": 1
+    },
+    {
+     "item": "ArrowNeedle",
+     "min": 5,
+     "max": 10,
+     "weight": 1
+    },
+    {
+     "item": "THSwordWood",
+     "min": 1,
+     "max": 1,
+     "weight": 0.1
+    },
+    {
+     "item": "Hook",
+     "min": 1,
+     "max": 1,
+     "weight": 0.5
+    },
+    {
+     "item": "Upgrader4Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.05
+    },
+    {
+     "item": "Upgrader4Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.025
+    },
+    {
+     "item": "Upgrader5Armor",
+     "min": 1,
+     "max": 1,
+     "weight": 0.02
+    },
+    {
+     "item": "Upgrader5Weapon",
+     "min": 1,
+     "max": 1,
+     "weight": 0.01
+    }
+   ]
+  },
+  "locations": [
+   {
+    "location": "Mistlands_GuardTower1_ruined_new"
+   },
+   {
+    "location": "Mistlands_GuardTower1_ruined_new2"
+   },
+   {
+    "location": "Mistlands_GuardTower3_ruined_new"
+   },
+   {
+    "location": "Mistlands_RockSpire1",
+    "chance": 75
+   }
+  ]
+ },
+ {
+  "id": "container_jotun_s_chest_7e09e7",
   "kind": "container",
   "name": "Jotun's Chest",
   "drops": {
@@ -23041,8 +23104,8 @@
    "items": [
     {
      "item": "AncientCoin",
-     "min": 4,
-     "max": 10,
+     "min": 3,
+     "max": 7,
      "weight": 1
     },
     {
@@ -23085,13 +23148,13 @@
      "item": "Upgrader7Armor",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.05
     },
     {
      "item": "Upgrader7Weapon",
      "min": 1,
      "max": 1,
-     "weight": 0.01
+     "weight": 0.025
     }
    ]
   },

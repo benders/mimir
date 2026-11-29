@@ -228,8 +228,7 @@
    0,
    1000
   ],
-  "requiredGlobalKey": "jotun_killed",
-  "huntPlayer": true
+  "requiredGlobalKey": "jotun_killed"
  },
  {
   "creature": "JotunWitch",
@@ -255,8 +254,7 @@
    0,
    1000
   ],
-  "requiredGlobalKey": "jotun_killed",
-  "huntPlayer": true
+  "requiredGlobalKey": "jotun_killed"
  },
  {
   "creature": "TrollFrost",
@@ -3140,6 +3138,33 @@
   ]
  },
  {
+  "creature": "Greyling",
+  "source": "world",
+  "list": "AltBiomes_Erik",
+  "altBiome": "Greyling Meadows",
+  "biomes": [
+   "Meadows"
+  ],
+  "biomeArea": "Median",
+  "maxSpawned": 20,
+  "interval": 2000,
+  "chance": 40,
+  "groupSize": [
+   10,
+   12
+  ],
+  "levels": [
+   1,
+   1
+  ],
+  "day": true,
+  "night": true,
+  "altitude": [
+   1,
+   1000
+  ]
+ },
+ {
   "creature": "Draugr",
   "source": "raid",
   "event": "army_bonemass",
@@ -4462,7 +4487,7 @@
   ],
   "count": {
    "max": 2,
-   "mean": 1.0
+   "mean": 1
   }
  },
  {
@@ -4494,7 +4519,7 @@
   ],
   "count": {
    "max": 2,
-   "mean": 1.0
+   "mean": 1
   }
  },
  {
@@ -4972,7 +4997,7 @@
   ],
   "count": {
    "max": 3,
-   "mean": 2.0
+   "mean": 2
   }
  },
  {
@@ -5648,7 +5673,7 @@
   "count": {
    "min": 2,
    "max": 4,
-   "mean": 3.0
+   "mean": 3
   }
  },
  {
@@ -5719,7 +5744,7 @@
   ],
   "count": {
    "max": 4,
-   "mean": 2.0
+   "mean": 2
   }
  },
  {
@@ -5751,7 +5776,7 @@
   ],
   "count": {
    "max": 4,
-   "mean": 2.0
+   "mean": 2
   }
  },
  {
@@ -5768,7 +5793,7 @@
   "count": {
    "min": 2,
    "max": 6,
-   "mean": 4.0
+   "mean": 4
   }
  },
  {
@@ -5818,7 +5843,7 @@
   "count": {
    "min": 2,
    "max": 4,
-   "mean": 3.0
+   "mean": 3
   }
  },
  {
@@ -5884,7 +5909,7 @@
   "count": {
    "min": 2,
    "max": 4,
-   "mean": 3.0
+   "mean": 3
   }
  },
  {
@@ -5901,7 +5926,7 @@
   "count": {
    "min": 2,
    "max": 4,
-   "mean": 3.0
+   "mean": 3
   }
  },
  {
@@ -5934,7 +5959,7 @@
   ],
   "count": {
    "max": 4,
-   "mean": 2.0
+   "mean": 2
   }
  },
  {
@@ -6585,7 +6610,7 @@
   "count": {
    "min": 1,
    "max": 9,
-   "mean": 5.0
+   "mean": 5
   }
  },
  {
@@ -6693,7 +6718,7 @@
   ],
   "count": {
    "max": 2,
-   "mean": 1.0
+   "mean": 1
   }
  },
  {
@@ -6773,7 +6798,7 @@
   ],
   "count": {
    "max": 2,
-   "mean": 1.0
+   "mean": 1
   }
  },
  {
@@ -6821,7 +6846,7 @@
   ],
   "count": {
    "max": 4,
-   "mean": 2.0
+   "mean": 2
   }
  },
  {
@@ -6853,7 +6878,7 @@
   ],
   "count": {
    "max": 6,
-   "mean": 2.0
+   "mean": 2
   }
  },
  {
@@ -6869,7 +6894,7 @@
   ],
   "count": {
    "max": 5,
-   "mean": 2.0
+   "mean": 2
   }
  },
  {
@@ -6933,7 +6958,7 @@
   ],
   "count": {
    "max": 19,
-   "mean": 7.0
+   "mean": 7
   }
  },
  {
@@ -7276,7 +7301,7 @@
   "count": {
    "max": 2,
    "atOnce": 2,
-   "mean": 1.0
+   "mean": 1
   }
  },
  {
@@ -7328,7 +7353,7 @@
   "count": {
    "max": 2,
    "atOnce": 2,
-   "mean": 1.0
+   "mean": 1
   }
  },
  {
@@ -7468,7 +7493,7 @@
   "count": {
    "min": 2,
    "max": 6,
-   "mean": 4.0
+   "mean": 4
   }
  },
  {
@@ -7486,7 +7511,7 @@
   "count": {
    "min": 2,
    "max": 6,
-   "mean": 4.0
+   "mean": 4
   }
  },
  {
@@ -7502,7 +7527,7 @@
   ],
   "count": {
    "max": 4,
-   "mean": 2.0
+   "mean": 2
   }
  },
  {
