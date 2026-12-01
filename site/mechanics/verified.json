@@ -18,7 +18,7 @@
    "Projectile.OnHit": "9cc9daec4ec0fc05",
    "SE_Stats.ModifyAdrenaline": "c2be2d0e7b34cd5f"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "blocking": {
   "methods": {
@@ -41,7 +41,7 @@
    "Skills.GetSkillFactor": "6f41779459992af6",
    "Skills.GetSkillLevel": "141f9c6b3a5cdda7"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "comfort": {
   "methods": {
@@ -57,7 +57,7 @@
    "SE_Rested.Setup": "b65cefd031c2008b",
    "SE_Rested.UpdateTTL": "111d3cf695fe8f13"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "creature-behavior": {
   "methods": {
@@ -83,7 +83,7 @@
    "SpawnAbility.Spawn": "f63a6e47950c18fc",
    "WearNTear.RPC_Damage": "bed29f2b376cd823"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "creature-levels": {
   "methods": {
@@ -104,7 +104,7 @@
    "SpawnSystem.Spawn": "4767d706bb463912",
    "TriggerSpawner.Spawn": "7091c5a823d3b31d"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "damage-types": {
   "methods": {
@@ -127,7 +127,7 @@
    "Player.GetBodyArmor": "1f6c0de02a0c2133",
    "SEMan.ApplyDamageMods": "e8b67a3135142cbd"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "drops": {
   "methods": {
@@ -141,7 +141,7 @@
    "Player.LateUpdate": "69158421ca394d76",
    "ZNet.GetNrOfPlayers": "7f30b14b98d970d0"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "food": {
   "methods": {
@@ -157,7 +157,7 @@
    "Player.UpdateStats": "18583f01de714bd5",
    "SE_Stats.ModifyHealthRegen": "c45d7305c256055a"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "forge-of-potential": {
   "methods": {
@@ -172,7 +172,7 @@
    "ZoneSystem.GenerateLocationsTimeSliced": "4ac8d1b1b6e68d08",
    "ZoneSystem.RemoveUnplacedLocations": "4bebcbce14b7575f"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "frost": {
   "methods": {
@@ -185,7 +185,7 @@
    "SE_Frost.AddDamage": "ba807658815e82ba",
    "SE_Frost.ModifySpeed": "ef875c558e43d91d"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "healing": {
   "methods": {
@@ -204,7 +204,7 @@
    "Projectile.OnHit": "9cc9daec4ec0fc05",
    "ZNet.GetTime": "c1bb8e512a0f37af"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "item-upgrades": {
   "methods": {
@@ -219,7 +219,7 @@
    "Piece.Requirement.GetAmount": "865d5669682df3e6",
    "Recipe.GetRequiredStationLevel": "f1fd98db0749ea7c"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "multiplayer": {
   "methods": {
@@ -260,7 +260,7 @@
    "ZNetScene.PointInsideActiveArea": "5e494e69b37c5320",
    "ZoneSystem.GetZonePos": "e4c05fae3d00a2f1"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "player-base": {
   "methods": {
@@ -294,7 +294,7 @@
    "SpawnSystem.IsSpawnPointGood": "723bd1187401b05c",
    "WearNTear.RPC_Damage": "bed29f2b376cd823"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "progression": {
   "methods": {
@@ -314,7 +314,7 @@
    "TriggerPersistentEventOnDestroy": "d88c690f36974cd2",
    "ZoneSystem.GetKeyValue": "bb4f5e6788e884e0"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "raids": {
   "methods": {
@@ -334,7 +334,7 @@
    "SpawnSystem.UpdateSpawning": "c812f23d14b2c2ac",
    "ZoneSystem.GetGlobalKey": "892584bd159106e5"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "skills": {
   "methods": {
@@ -366,7 +366,7 @@
    "Skills.Skill.GetNextLevelRequirement": "363e6715f72b2d7c",
    "Skills.Skill.Raise": "9431d3cc640e48d5"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "taming": {
   "methods": {
@@ -419,7 +419,7 @@
    "Tameable.UseItem": "c39a62825a007614",
    "TeleportWorld.Teleport": "e3f85717cc88564e"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  },
  "weapons": {
   "methods": {
@@ -459,6 +459,6 @@
    "Tameable.Command": "43667d1a85e4dcba",
    "Tameable.UnsummonMaxInstances": "6f4a15c12d31423e"
   },
-  "version": "1.0.31"
+  "version": "1.0.32"
  }
 }

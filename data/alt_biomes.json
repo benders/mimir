@@ -112,7 +112,7 @@
   "max": 5,
   "minDistance": 1900,
   "size": [
-   99,
+   66,
    299
   ],
   "height": [
@@ -336,7 +336,7 @@
   "max": 5,
   "minDistance": 500,
   "size": [
-   99,
+   33,
    199
   ],
   "height": [
@@ -713,8 +713,8 @@
   "max": 2,
   "minDistance": 2000,
   "size": [
-   99,
-   299
+   66,
+   199
   ],
   "height": [
    30,
