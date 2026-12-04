@@ -1802,6 +1802,13 @@ def biome_list(s: dict) -> str:
     return "any biome" if len(bs) >= len(BIOMES) else ", ".join(biome_link(b) for b in bs)
 
 
+def summon_note(s: dict) -> str:
+    """A boss altar's spawn note; `placed`: one is already there from world generation, the offering brings another."""
+    sm = s["summon"]
+    how = link("item", sm["item"], sm.get("amount")) if sm.get("item") else "an offering"
+    return f"already there from world generation; summoned again with {how}" if s.get("placed") else f"summoned with {how}"
+
+
 def spawn_sections(spawns: list[dict]) -> str:
     """Where a creature comes from: ambient world spawns, locations and dungeons, raids, offspring, summons and boss phases."""
     by = defaultdict(list)
@@ -1836,8 +1843,7 @@ def spawn_sections(spawns: list[dict]) -> str:
         if s.get("respawning"):
             notes.append("respawns")
         if s.get("summon"):
-            sm = s["summon"]
-            notes.append("summoned with " + (link("item", sm["item"], sm.get("amount")) if sm.get("item") else "an offering"))
+            notes.append(summon_note(s))
         rows.append([location_ref(s["location"]), biome_list(s), stars(*s["levels"]) if s.get("levels") else "",
                      spawn_count(s), "; ".join(notes)])
     counted = any(r[3] for r in rows)
@@ -2519,8 +2525,8 @@ def location_page(name: str, dungeon: bool = False) -> None:
         notes = [x for x in ["inside" if s["source"] == "dungeon" else outside] if x]
         if s.get("respawning"):
             notes.append("respawns")
-        if sm := s.get("summon"):
-            notes.append("summoned with " + (link("item", sm["item"], sm.get("amount")) if sm.get("item") else "an offering"))
+        if s.get("summon"):
+            notes.append(summon_note(s))
         key = (s["creature"], s["source"])
         e = rows.setdefault(key, [link("creature", s["creature"]), stars(*s["levels"]) if s.get("levels") else "",
                                   "; ".join(notes), set(), {}])

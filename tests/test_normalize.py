@@ -679,6 +679,8 @@ class Entities(FixtureCase):
         self.assertEqual(camp["levels"], [1, 3])  # merged; swapped min/max fixed
         self.assertTrue(camp["respawning"])
         self.assertEqual(s["Chief", "Lair"]["summon"], {"item": "Ore", "amount": 3})
+        self.assertTrue(s["Chief", "Lair"]["placed"])  # placed and summoned again at the altar
+        self.assertNotIn("placed", s["Pup", "Lair"])  # a placed creature with no altar: no flag
 
     def test_offering_item_stands(self):
         f = {"m_useItemStands": True, "m_itemStandPrefix": "CupHolder", "m_bossItem": None, "m_bossItems": 3}

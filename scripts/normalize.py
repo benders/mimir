@@ -1411,7 +1411,9 @@ def offering(f: dict, instances: list[dict]) -> dict:
 
 
 def merge_spawners(found: list[dict]) -> list[dict]:
-    """One entry per creature: widest level range; respawning if any spawner respawns."""
+    """One entry per creature: widest level range; respawning if any spawner respawns. `placed` (a copy stands there
+    from world generation) is kept only next to a `summon`: the Queen is in her room before anyone offers at the altar
+    (ZoneSystem.SpawnLocation -> DungeonGenerator.PlaceRoom), the altar only brings another."""
     by = {}
     for x in found:
         e = by.setdefault(x["creature"], {"creature": x["creature"]})
@@ -1422,6 +1424,11 @@ def merge_spawners(found: list[dict]) -> list[dict]:
             e["respawning"] = True
         if "summon" in x:
             e["summon"] = x["summon"]
+        if x.get("placed"):
+            e["placed"] = True
+    for e in by.values():
+        if "summon" not in e:
+            e.pop("placed", None)
     return [by[k] for k in sorted(by)]
 
 
@@ -1943,7 +1950,8 @@ def location_spawns() -> list[dict]:
         if not dungeon:
             counts[name] = spawn_counts(p)
         found[name, dungeon] += spawners_in({"components": with_instances(p), "instances": p.get("instances", [])})
-        found[name, dungeon] += [{"creature": n} for n in sorted(placed_prefabs(p)) if n in PREFABS and is_creature(n)]
+        found[name, dungeon] += [{"creature": n, "placed": True} for n in sorted(placed_prefabs(p))
+                                 if n in PREFABS and is_creature(n)]
         biomes_of[name] = bs
     out = []
     for name in sorted(biomes_of):

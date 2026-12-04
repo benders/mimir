@@ -4919,7 +4919,8 @@
   "summon": {
    "item": "HatefulBlood",
    "amount": 3
-  }
+  },
+  "placed": true
  },
  {
   "creature": "Skeleton_Meadows_noarcher",
@@ -5602,7 +5603,8 @@
   "summon": {
    "item": "TrophySeekerBrute",
    "amount": 3
-  }
+  },
+  "placed": true
  },
  {
   "creature": "Seeker",

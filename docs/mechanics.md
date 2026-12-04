@@ -35,3 +35,29 @@ The `HildirKey_*` items (Brass, Silver, Bronze Key) look like cut content: their
 `TreasureChest_{forestcrypt,mountaincave,plainsfortress}_hildir`, which no location or dungeon room places, and no
 `Door.m_keyItem` in the dump or code path refers to them (nothing in the decompiled assembly names them). Verified
 against the dump and code, not in-game.
+
+## The Queen and the Infested Citadel (`OfferingBowl`, `Door`, `Teleport`, `BaseAI.SetAlerted`)
+
+The Queen (`SeekerQueen`) is placed in her room by world generation, not by the door or the altar. The Citadel's
+entrance room `dvergr_new_bossroom_ENTRANCE02` holds a `Boss/SeekerQueen` instance (persistent `ZNetView`,
+`m_sleeping: false`). When the zone is first generated, `ZoneSystem.SpawnLocation` instantiates the location's
+`DungeonGenerator` and calls `Generate`, and `DungeonGenerator.PlaceRoom` instantiates every active `ZNetView` in each
+room, the Queen included. She is there, out of reach above the entrance, long before anyone gets in.
+
+- Door `dungeon_queen_door` ("Dvergr Vault"): `Door.Interact` needs `DvergrKey` (Sealbreaker) in the inventory, "Need key:
+  Sealbreaker" / "Using key: Sealbreaker"; `m_consumeKey` is false, so the key is kept. Once open, a keyed door can't be
+  closed. Opening only enables `m_openEnable` (`green gass`, an effect); it spawns nothing.
+- Gateway `Teleport`: "Enter" on hover; after the teleport `Teleport.Interact` shows `m_enterText` "Infested Citadel" with
+  `MessageHud.ShowBiomeFoundMsg(..., playStinger: false)`. You arrive in the entrance room, which is her room.
+- She becomes alerted on seeing a player within `m_alertRange` 30 m times its stealth factor (`MonsterAI.UpdateAI`), on being hit, and so on.
+  `BaseAI.SetAlerted` then shows "The Queen wants it all" to everyone, once per Queen (`ZDOVars.s_shownAlertMessage`).
+  The boss health bar appears at the same moment (`EnemyHud.TestShow`: a boss within `m_maxShowDistanceBoss` that is
+  alerted, and kept while visible since she has `m_dontHideBossHud`).
+- Altar (`OfferingBowl` "Hive seat", same room): 3 `TrophySeekerBrute` (Seeker Soldier Trophy) are offered from the
+  inventory (`m_useItemStands` false) and spawn another Queen after 12 s (`SpawnBoss` → `DelayedSpawnBoss`). This is the
+  way to fight her again after the first kill. `CanSpawnBoss` only looks for a free spawn point and doesn't check for a
+  living Queen, so an offering while she lives brings a second one; only a spawn already queued
+  (`IsBossSpawnQueued`) blocks another offering. Not verified in-game.
+
+The data records this as `placed: true` on the boss's `summon` spawn (`normalize.merge_spawners`); the Frozen King in
+`DN_Bossroom` is the other boss placed that way.

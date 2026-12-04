@@ -199,7 +199,7 @@ class Site(unittest.TestCase):
         self.assertIn("while lying alone (not stacked) and inside a fire's heat", egg)
         self.assertNotIn("under a roof", egg)  # requireUnderRoof=False
         chief = (self.out / "creatures/Chief.html").read_text(encoding="utf-8")
-        self.assertIn("summoned with", chief)
+        self.assertIn("already there from world generation; summoned again with", chief)  # placed and at the altar
         self.assertIn('href="items/Ore.html"', chief)
 
     def test_summon_and_phase_sections(self):

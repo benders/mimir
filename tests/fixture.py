@@ -595,6 +595,7 @@ def write_dump(raw: Path) -> Path:
         {"prefab": "Spawner_Raider", "path": "cave/Spawner_Raider"},
         {"prefab": "Spawner_Raider", "path": "cave/Spawner_Raider (1)", "randomSpawn": {"chance": 50}},  # count 1-2
         {"prefab": "Pup", "path": "cave/Pup"},  # a creature placed directly
+        {"prefab": "Chief", "path": "boss/Chief"},  # the altar's boss, already standing there
         {"prefab": "CupHolder", "path": "altar/CupHolder"}, {"prefab": "CupHolder", "path": "altar/CupHolder (1)"},
         {"prefab": "CupHolder", "path": "altar/CupHolder (2)", "inactive": True},  # never placed: not a stand to fill
         {"prefab": "Crate", "path": "cave/Crate", "randomSpawn": {"chance": 40}},  # may or may not be there
